@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-11-29T07:26:28Z",
- "watermark": "2026-11-29T06:26:28Z",
+ "generated_at": "2026-11-29T20:30:16Z",
+ "watermark": "2026-11-29T19:30:16Z",
  "prs": [
   {
    "number": 25085,
@@ -29935,6 +29935,24 @@
    "last_activity_at": "2026-10-30T16:50:30Z"
   },
   {
+   "number": 123737,
+   "title": "video: add standard encoder controls and stm32_venc support",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123737",
+   "author": "changyeon-jo",
+   "state": "open",
+   "created_at": "2026-10-27T18:15:38Z",
+   "labeled_at": "2026-11-29T19:26:38Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Tests",
+    "Video"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-11-29T19:27:00Z"
+  },
+  {
    "number": 123771,
    "title": "soc: st: stm32: stm32mp13: Disable alignment check by default",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123771",
@@ -30304,7 +30322,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-02T16:04:41Z",
-   "last_activity_at": "2026-11-23T14:03:12Z"
+   "last_activity_at": "2026-11-29T11:14:59Z"
   },
   {
    "number": 124174,
@@ -30338,7 +30356,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-10T09:03:06Z",
-   "last_activity_at": "2026-11-27T15:36:54Z"
+   "last_activity_at": "2026-11-29T08:22:18Z"
   },
   {
    "number": 124229,
@@ -30884,7 +30902,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-07T06:45:31Z",
-   "last_activity_at": "2026-11-25T15:08:08Z"
+   "last_activity_at": "2026-11-29T09:51:09Z"
   },
   {
    "number": 124999,
@@ -32625,7 +32643,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-25T17:14:51Z",
-   "last_activity_at": "2026-11-28T17:55:32Z"
+   "last_activity_at": "2026-11-29T17:37:00Z"
   },
   {
    "number": 127103,
@@ -32677,9 +32695,9 @@
    "areas": [
     "Video"
    ],
-   "review_decision": "APPROVED",
+   "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-27T13:08:23Z",
-   "last_activity_at": "2026-11-28T12:46:34Z"
+   "last_activity_at": "2026-11-29T16:48:52Z"
   },
   {
    "number": 127123,
@@ -32750,6 +32768,23 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-26T12:39:31Z",
    "last_activity_at": "2026-11-27T14:27:18Z"
+  },
+  {
+   "number": 127168,
+   "title": "drivers: lora: enable STM32WL SMPS clock detection",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127168",
+   "author": "ido-shafrir",
+   "state": "open",
+   "created_at": "2026-11-26T06:55:50Z",
+   "labeled_at": "2026-11-29T10:00:46Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "LoRa"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-11-29T10:01:08Z"
   },
   {
    "number": 127175,
@@ -32964,9 +32999,9 @@
    "areas": [
     "Video"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-11-27T19:31:54Z",
-   "last_activity_at": "2026-11-28T14:26:35Z"
+   "last_activity_at": "2026-11-29T10:15:22Z"
   },
   {
    "number": 127328,
@@ -33159,6 +33194,41 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-11-28T17:43:17Z"
+  },
+  {
+   "number": 127494,
+   "title": "drivers: ieee802154: promise the device identity to the compiler",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127494",
+   "author": "maass-hamburg",
+   "state": "open",
+   "created_at": "2026-11-28T23:01:26Z",
+   "labeled_at": "2026-11-29T13:26:12Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "IEEE 802.15.4"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-11-29T13:27:11Z"
+  },
+  {
+   "number": 127515,
+   "title": "boards: st: stm32l496g_disco: add orange LD1 on MFX GPIO4",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127515",
+   "author": "andrey-starodubtsev",
+   "state": "open",
+   "created_at": "2026-11-29T10:03:39Z",
+   "labeled_at": "2026-11-29T10:05:18Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs",
+    "GPIO"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-11-29T10:05:37Z"
   }
  ]
 }
