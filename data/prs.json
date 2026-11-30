@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-11-29T20:30:16Z",
- "watermark": "2026-11-29T19:30:16Z",
+ "generated_at": "2026-11-30T08:20:35Z",
+ "watermark": "2026-11-30T07:20:35Z",
  "prs": [
   {
    "number": 25085,
@@ -23043,7 +23043,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-08-26T14:45:37Z",
-   "last_activity_at": "2026-10-29T07:40:20Z"
+   "last_activity_at": "2026-11-30T00:47:26Z"
   },
   {
    "number": 116855,
@@ -28168,7 +28168,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-10-13T08:28:26Z",
-   "last_activity_at": "2026-11-27T15:42:21Z"
+   "last_activity_at": "2026-11-30T07:57:17Z"
   },
   {
    "number": 121484,
@@ -30322,7 +30322,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-02T16:04:41Z",
-   "last_activity_at": "2026-11-29T11:14:59Z"
+   "last_activity_at": "2026-11-30T03:36:33Z"
   },
   {
    "number": 124174,
@@ -30902,7 +30902,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-07T06:45:31Z",
-   "last_activity_at": "2026-11-29T09:51:09Z"
+   "last_activity_at": "2026-11-30T02:17:25Z"
   },
   {
    "number": 124999,
@@ -32643,7 +32643,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-25T17:14:51Z",
-   "last_activity_at": "2026-11-29T17:37:00Z"
+   "last_activity_at": "2026-11-29T20:59:51Z"
   },
   {
    "number": 127103,
@@ -32695,9 +32695,9 @@
    "areas": [
     "Video"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-11-27T13:08:23Z",
-   "last_activity_at": "2026-11-29T16:48:52Z"
+   "last_activity_at": "2026-11-30T07:51:10Z"
   },
   {
    "number": 127123,
@@ -32783,8 +32783,8 @@
     "LoRa"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-11-29T10:01:08Z"
+   "first_review_at": "2026-11-30T08:13:13Z",
+   "last_activity_at": "2026-11-30T08:13:13Z"
   },
   {
    "number": 127175,
@@ -33001,7 +33001,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-11-27T19:31:54Z",
-   "last_activity_at": "2026-11-29T10:15:22Z"
+   "last_activity_at": "2026-11-30T07:55:17Z"
   },
   {
    "number": 127328,
@@ -33175,8 +33175,8 @@
     "Boards/SoCs"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-11-28T12:56:21Z"
+   "first_review_at": "2026-11-30T08:04:10Z",
+   "last_activity_at": "2026-11-30T08:04:10Z"
   },
   {
    "number": 127475,
@@ -33192,8 +33192,8 @@
     "Ethernet"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-11-28T17:43:17Z"
+   "first_review_at": "2026-11-30T07:49:38Z",
+   "last_activity_at": "2026-11-30T07:49:39Z"
   },
   {
    "number": 127494,
@@ -33229,6 +33229,40 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-11-29T10:05:37Z"
+  },
+  {
+   "number": 127554,
+   "title": "drivers: dma: stm32: set TRBUFF for U(S)ART streams on STM32H7",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127554",
+   "author": "pauxav06",
+   "state": "open",
+   "created_at": "2026-11-29T23:45:35Z",
+   "labeled_at": "2026-11-29T23:47:16Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "DMA"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-11-29T23:47:33Z"
+  },
+  {
+   "number": 127555,
+   "title": "drivers: serial: stm32: keep IDLE pending across an RX buffer swap",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127555",
+   "author": "pauxav06",
+   "state": "open",
+   "created_at": "2026-11-29T23:45:51Z",
+   "labeled_at": "2026-11-29T23:47:27Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "UART"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-11-29T23:47:44Z"
   }
  ]
 }
