@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
  "label": "Ethernet",
- "message": "5 open, median 46 d",
- "color": "FAD200",
+ "message": "6 open, median 27 d",
+ "color": "001E91",
  "labelColor": "B0B7B9",
  "cacheSeconds": 300
 }
