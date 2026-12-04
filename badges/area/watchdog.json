@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
  "label": "Watchdog",
- "message": "2 open, median 17 d",
- "color": "001E91",
+ "message": "1 open, median 32 d",
+ "color": "FAD200",
  "labelColor": "B0B7B9",
  "cacheSeconds": 300
 }

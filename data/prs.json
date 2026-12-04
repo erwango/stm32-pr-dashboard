@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T07:55:26Z",
- "watermark": "2026-12-04T06:55:26Z",
+ "generated_at": "2026-12-04T20:49:32Z",
+ "watermark": "2026-12-04T19:49:32Z",
  "prs": [
   {
    "number": 25085,
@@ -13684,7 +13684,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-05-07T08:57:39Z",
-   "last_activity_at": "2026-11-26T10:53:05Z"
+   "last_activity_at": "2026-12-04T15:26:35Z"
   },
   {
    "number": 107111,
@@ -15364,18 +15364,18 @@
    "title": "drivers: flash: stm32: xspi: fix clock prescaler for SPI-mode flash init",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/108786",
    "author": "zacck",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-05-09T06:23:33Z",
    "labeled_at": "2026-05-09T06:25:04Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T20:00:20Z",
+   "merged_at": "2026-12-04T20:00:20Z",
    "areas": [
     "Flash",
     "MEMC"
    ],
-   "review_decision": "CHANGES_REQUESTED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-05-11T09:46:27Z",
-   "last_activity_at": "2026-12-03T15:22:10Z"
+   "last_activity_at": "2026-12-04T20:00:20Z"
   },
   {
    "number": 108814,
@@ -17110,7 +17110,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-11-04T00:40:45Z"
+   "last_activity_at": "2026-12-04T15:24:04Z"
   },
   {
    "number": 110439,
@@ -17279,7 +17279,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-06-19T06:32:09Z",
-   "last_activity_at": "2026-12-03T21:33:39Z"
+   "last_activity_at": "2026-12-04T14:53:04Z"
   },
   {
    "number": 110582,
@@ -19533,7 +19533,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-07-02T22:24:50Z",
-   "last_activity_at": "2026-12-03T18:58:15Z"
+   "last_activity_at": "2026-12-04T08:30:04Z"
   },
   {
    "number": 112648,
@@ -21987,7 +21987,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-09-11T12:35:14Z",
-   "last_activity_at": "2026-12-04T07:22:49Z"
+   "last_activity_at": "2026-12-04T08:14:40Z"
   },
   {
    "number": 115456,
@@ -22107,7 +22107,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-08-10T05:47:22Z",
-   "last_activity_at": "2026-11-26T16:03:59Z"
+   "last_activity_at": "2026-12-04T15:24:56Z"
   },
   {
    "number": 115583,
@@ -27034,7 +27034,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-03T17:08:52Z",
-   "last_activity_at": "2026-12-03T23:08:25Z"
+   "last_activity_at": "2026-12-04T08:51:10Z"
   },
   {
    "number": 120786,
@@ -27966,18 +27966,18 @@
    "title": "[Backport v4.4-branch] drivers: bluetooth: hci_stm32wba: report busy only on buffer exhaustion",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121320",
    "author": "d3zd3z",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-10-05T12:24:15Z",
    "labeled_at": "2026-10-05T12:25:49Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T19:03:59Z",
+   "merged_at": "2026-12-04T19:03:59Z",
    "areas": [
     "Bluetooth",
     "Bluetooth HCI"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-10-05T12:26:39Z",
-   "last_activity_at": "2026-12-02T16:59:57Z"
+   "last_activity_at": "2026-12-04T19:04:02Z"
   },
   {
    "number": 121333,
@@ -28192,7 +28192,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-10-13T08:28:26Z",
-   "last_activity_at": "2026-12-04T07:36:07Z"
+   "last_activity_at": "2026-12-04T13:07:47Z"
   },
   {
    "number": 121484,
@@ -30293,7 +30293,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-02T16:17:52Z",
-   "last_activity_at": "2026-12-04T01:11:00Z"
+   "last_activity_at": "2026-12-04T10:01:11Z"
   },
   {
    "number": 124129,
@@ -30682,7 +30682,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-04T15:53:29Z",
-   "last_activity_at": "2026-12-01T15:04:23Z"
+   "last_activity_at": "2026-12-04T14:02:18Z"
   },
   {
    "number": 124606,
@@ -32238,9 +32238,9 @@
     "Sensors",
     "Tests"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-04T07:36:16Z",
-   "last_activity_at": "2026-12-04T07:36:16Z"
+   "last_activity_at": "2026-12-04T16:57:03Z"
   },
   {
    "number": 126577,
@@ -32600,7 +32600,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-30T10:43:08Z",
-   "last_activity_at": "2026-12-04T07:44:11Z"
+   "last_activity_at": "2026-12-04T17:57:07Z"
   },
   {
    "number": 127038,
@@ -32924,18 +32924,18 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-30T10:44:01Z",
-   "last_activity_at": "2026-12-03T14:42:11Z"
+   "last_activity_at": "2026-12-04T13:44:30Z"
   },
   {
    "number": 127196,
    "title": "drivers: dali: pwm: take the alarms from a counter-alarms property",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127196",
    "author": "pdgendt",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-11-26T10:42:51Z",
    "labeled_at": "2026-12-02T13:55:50Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T17:15:20Z",
+   "merged_at": "2026-12-04T17:15:20Z",
    "areas": [
     "Boards/SoCs",
     "DALI",
@@ -32944,9 +32944,9 @@
     "Samples",
     "Shields"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T16:34:58Z",
-   "last_activity_at": "2026-12-03T10:49:22Z"
+   "last_activity_at": "2026-12-04T17:16:07Z"
   },
   {
    "number": 127233,
@@ -33025,20 +33025,20 @@
    "title": "drivers: ethernet: wifi: hdlc_rcp_if: fix Kconfig and CMake style",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127263",
    "author": "maass-hamburg",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-11-26T17:49:54Z",
    "labeled_at": "2026-11-26T20:12:42Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T17:15:29Z",
+   "merged_at": "2026-12-04T17:15:29Z",
    "areas": [
     "Ethernet",
     "IEEE 802.15.4",
     "Tests",
     "Wi-Fi"
    ],
-   "review_decision": "CHANGES_REQUESTED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-11-27T09:27:40Z",
-   "last_activity_at": "2026-12-01T17:36:52Z"
+   "last_activity_at": "2026-12-04T17:15:29Z"
   },
   {
    "number": 127268,
@@ -33143,7 +33143,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-27T14:13:22Z",
-   "last_activity_at": "2026-11-28T14:09:41Z"
+   "last_activity_at": "2026-12-04T15:06:06Z"
   },
   {
    "number": 127353,
@@ -33357,17 +33357,17 @@
    "title": "drivers: i2c: promise the device identity to the compiler",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127498",
    "author": "maass-hamburg",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-11-28T23:05:10Z",
    "labeled_at": "2026-12-02T11:30:46Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T13:56:46Z",
+   "merged_at": "2026-12-04T13:56:46Z",
    "areas": [
     "I2C"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T14:50:22Z",
-   "last_activity_at": "2026-12-03T23:37:03Z"
+   "last_activity_at": "2026-12-04T16:24:50Z"
   },
   {
    "number": 127515,
@@ -33392,17 +33392,17 @@
    "title": "drivers: dma: stm32: set TRBUFF for U(S)ART streams on STM32H7",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127554",
    "author": "pauxav06",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-11-29T23:45:35Z",
    "labeled_at": "2026-11-29T23:47:16Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T17:15:51Z",
+   "merged_at": "2026-12-04T17:15:51Z",
    "areas": [
     "DMA"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-11-30T13:45:03Z",
-   "last_activity_at": "2026-12-03T16:07:59Z"
+   "last_activity_at": "2026-12-04T17:16:20Z"
   },
   {
    "number": 127555,
@@ -33462,17 +33462,17 @@
    "title": "drivers: watchdog: promise the device identity to the compiler",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127664",
    "author": "maass-hamburg",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-11-30T13:16:35Z",
    "labeled_at": "2026-12-02T13:13:48Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T13:56:55Z",
+   "merged_at": "2026-12-04T13:56:55Z",
    "areas": [
     "Watchdog"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T13:06:32Z",
-   "last_activity_at": "2026-12-04T03:19:10Z"
+   "last_activity_at": "2026-12-04T16:24:27Z"
   },
   {
    "number": 127778,
@@ -33490,7 +33490,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-01T09:31:01Z",
-   "last_activity_at": "2026-12-03T17:12:54Z"
+   "last_activity_at": "2026-12-04T15:45:44Z"
   },
   {
    "number": 127798,
@@ -33531,17 +33531,17 @@
    "title": "dts: st: u3: fix flash write-block-size",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127847",
    "author": "mjaun",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-01T14:15:10Z",
    "labeled_at": "2026-12-01T14:16:44Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T17:16:29Z",
+   "merged_at": "2026-12-04T17:16:29Z",
    "areas": [
     "Unclassified"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-01T14:52:53Z",
-   "last_activity_at": "2026-12-03T15:59:18Z"
+   "last_activity_at": "2026-12-04T17:16:29Z"
   },
   {
    "number": 127854,
@@ -33559,112 +33559,112 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-01T15:12:58Z",
-   "last_activity_at": "2026-12-02T13:30:32Z"
+   "last_activity_at": "2026-12-04T20:45:34Z"
   },
   {
    "number": 127951,
    "title": "drivers: adc: stm32: remove unused fields from struct stream",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127951",
    "author": "rgallaispou",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-02T00:31:21Z",
    "labeled_at": "2026-12-02T00:32:53Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T13:57:39Z",
+   "merged_at": "2026-12-04T13:57:38Z",
    "areas": [
     "ADC"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T07:38:55Z",
-   "last_activity_at": "2026-12-02T08:59:54Z"
+   "last_activity_at": "2026-12-04T13:57:39Z"
   },
   {
    "number": 127980,
    "title": "STM32G5: Introduce temperature and voltage sensors",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127980",
    "author": "juickar",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-02T09:54:10Z",
    "labeled_at": "2026-12-02T09:55:47Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T13:58:31Z",
+   "merged_at": "2026-12-04T13:58:31Z",
    "areas": [
     "Boards/SoCs"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T13:19:27Z",
-   "last_activity_at": "2026-12-03T14:50:51Z"
+   "last_activity_at": "2026-12-04T13:58:31Z"
   },
   {
    "number": 128002,
    "title": "dts: bindings: pinctrl: st: split slew rate binding",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128002",
    "author": "eszSTM",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-02T13:01:36Z",
    "labeled_at": "2026-12-02T13:03:03Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T17:16:55Z",
+   "merged_at": "2026-12-04T17:16:55Z",
    "areas": [
     "Devicetree Binding",
     "Pinctrl"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T13:45:14Z",
-   "last_activity_at": "2026-12-02T16:23:40Z"
+   "last_activity_at": "2026-12-04T17:16:55Z"
   },
   {
    "number": 128005,
    "title": "boards: st: stm32h7p5ixx: Set I2C frequency on STM32H7P5",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128005",
    "author": "djiatsaf-st",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-02T13:12:27Z",
    "labeled_at": "2026-12-02T13:13:59Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T17:17:03Z",
+   "merged_at": "2026-12-04T17:17:03Z",
    "areas": [
     "Boards/SoCs"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T14:36:51Z",
-   "last_activity_at": "2026-12-03T12:30:37Z"
+   "last_activity_at": "2026-12-04T17:17:03Z"
   },
   {
    "number": 128012,
    "title": "STM32G5: Introduce SPI support ",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128012",
    "author": "juickar",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-02T14:25:41Z",
    "labeled_at": "2026-12-02T14:27:14Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T20:03:48Z",
+   "merged_at": "2026-12-04T20:03:48Z",
    "areas": [
     "Boards/SoCs",
     "SPI",
     "Tests"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T14:50:00Z",
-   "last_activity_at": "2026-12-03T13:36:35Z"
+   "last_activity_at": "2026-12-04T20:03:48Z"
   },
   {
    "number": 128014,
    "title": "boards: st: stm32n6570_dk: reset before SWD flashing",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128014",
    "author": "AntoinePST",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-02T15:22:17Z",
    "labeled_at": "2026-12-02T15:23:53Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T20:04:03Z",
+   "merged_at": "2026-12-04T20:04:03Z",
    "areas": [
     "Boards/SoCs"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T16:17:43Z",
-   "last_activity_at": "2026-12-03T12:30:34Z"
+   "last_activity_at": "2026-12-04T20:04:03Z"
   },
   {
    "number": 128016,
@@ -33707,34 +33707,34 @@
    "title": "[Backport v4.5-branch] drivers: ethernet: stm32: Hold a packet reference in the TX context",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128030",
    "author": "github-actions",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-02T16:14:59Z",
    "labeled_at": "2026-12-03T08:38:08Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T18:16:06Z",
+   "merged_at": "2026-12-04T18:16:05Z",
    "areas": [
     "Ethernet"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-03T08:34:25Z",
-   "last_activity_at": "2026-12-03T09:26:51Z"
+   "last_activity_at": "2026-12-04T18:16:09Z"
   },
   {
    "number": 128045,
    "title": "[Backport v4.5-branch] drivers: video: stm32_venc: reuse free EWL chunk slots",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128045",
    "author": "github-actions",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-02T16:23:13Z",
    "labeled_at": "2026-12-03T08:37:54Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T18:16:47Z",
+   "merged_at": "2026-12-04T18:16:47Z",
    "areas": [
     "Video"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-03T08:30:30Z",
-   "last_activity_at": "2026-12-03T13:22:49Z"
+   "last_activity_at": "2026-12-04T18:16:50Z"
   },
   {
    "number": 128050,
@@ -33758,18 +33758,18 @@
    "title": "[Backport v4.5-branch] Bluetooth: HCI: Fix RX buffer length checks in five drivers",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128052",
    "author": "github-actions",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-02T16:26:55Z",
    "labeled_at": "2026-12-03T09:18:24Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T18:17:29Z",
+   "merged_at": "2026-12-04T18:17:29Z",
    "areas": [
     "Bluetooth",
     "Bluetooth HCI"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T20:10:50Z",
-   "last_activity_at": "2026-12-03T09:35:12Z"
+   "last_activity_at": "2026-12-04T18:17:31Z"
   },
   {
    "number": 128092,
@@ -33804,7 +33804,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-02T22:40:20Z",
-   "last_activity_at": "2026-12-02T22:54:33Z"
+   "last_activity_at": "2026-12-04T15:49:16Z"
   },
   {
    "number": 128101,
@@ -33896,7 +33896,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-04T07:34:53Z"
+   "last_activity_at": "2026-12-04T09:50:47Z"
   },
   {
    "number": 128195,
@@ -33916,6 +33916,93 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-03T16:38:42Z"
+  },
+  {
+   "number": 128262,
+   "title": "drivers: usb: udc: stm32: set XCVRDLY for ULPI PHYs",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128262",
+   "author": "dinhnamuet",
+   "state": "open",
+   "created_at": "2026-12-04T10:37:11Z",
+   "labeled_at": "2026-12-04T10:38:55Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "USB"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-04T14:48:13Z",
+   "last_activity_at": "2026-12-04T16:08:50Z"
+  },
+  {
+   "number": 128279,
+   "title": "drivers: sdhc: stm32: Fix the DMA error handling and add the SDIO card interrupt",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128279",
+   "author": "jerome-pouiller",
+   "state": "open",
+   "created_at": "2026-12-04T12:28:27Z",
+   "labeled_at": "2026-12-04T12:30:12Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Disk Access"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-04T13:27:29Z"
+  },
+  {
+   "number": 128284,
+   "title": "dts: stm32l4: Add missing SoCs",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128284",
+   "author": "erwango",
+   "state": "open",
+   "created_at": "2026-12-04T13:01:55Z",
+   "labeled_at": "2026-12-04T13:03:23Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-04T13:03:40Z"
+  },
+  {
+   "number": 128292,
+   "title": "STM32G5: Introduce AES, RNG, CRC and Hash support",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128292",
+   "author": "juickar",
+   "state": "open",
+   "created_at": "2026-12-04T13:39:17Z",
+   "labeled_at": "2026-12-04T13:40:58Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs",
+    "Crypto / RNG",
+    "Tests"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-04T13:41:29Z"
+  },
+  {
+   "number": 128295,
+   "title": "dts: arm: stm32u3: Add missing stm32u3b5",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128295",
+   "author": "erwango",
+   "state": "open",
+   "created_at": "2026-12-04T13:55:02Z",
+   "labeled_at": "2026-12-04T13:56:41Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-04T14:08:20Z",
+   "last_activity_at": "2026-12-04T14:49:20Z"
   }
  ]
 }
