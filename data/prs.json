@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T20:49:32Z",
- "watermark": "2026-12-04T19:49:32Z",
+ "generated_at": "2026-12-05T07:44:59Z",
+ "watermark": "2026-12-05T06:44:59Z",
  "prs": [
   {
    "number": 25085,
@@ -21987,7 +21987,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-09-11T12:35:14Z",
-   "last_activity_at": "2026-12-04T08:14:40Z"
+   "last_activity_at": "2026-12-04T21:44:16Z"
   },
   {
    "number": 115456,
@@ -26185,11 +26185,11 @@
    "title": "Add stm32mp13 cryp support",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/120200",
    "author": "BernardPuel",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-09-24T07:42:37Z",
    "labeled_at": "2026-09-24T07:44:15Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-05T04:45:02Z",
+   "merged_at": "2026-12-05T04:45:02Z",
    "areas": [
     "Boards/SoCs",
     "Crypto / RNG",
@@ -26197,9 +26197,9 @@
     "Samples",
     "Tests"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-09-24T08:33:55Z",
-   "last_activity_at": "2026-12-02T14:26:35Z"
+   "last_activity_at": "2026-12-05T04:45:02Z"
   },
   {
    "number": 120205,
@@ -29261,7 +29261,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-10-19T09:30:53Z",
-   "last_activity_at": "2026-12-04T02:18:48Z"
+   "last_activity_at": "2026-12-05T00:41:46Z"
   },
   {
    "number": 122491,
@@ -29615,17 +29615,17 @@
    "title": "boards: st: stm32h573i_dk: fix LCD pixel format",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/122992",
    "author": "mravenca",
-   "state": "open",
+   "state": "closed",
    "created_at": "2026-10-21T11:25:52Z",
    "labeled_at": "2026-10-21T11:27:15Z",
-   "closed_at": null,
+   "closed_at": "2026-12-05T00:41:28Z",
    "merged_at": null,
    "areas": [
     "Boards/SoCs"
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-10-28T12:48:38Z",
-   "last_activity_at": "2026-11-28T00:40:04Z"
+   "last_activity_at": "2026-12-05T00:41:28Z"
   },
   {
    "number": 122995,
@@ -32095,7 +32095,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-23T10:18:55Z",
-   "last_activity_at": "2026-12-03T07:52:36Z"
+   "last_activity_at": "2026-12-04T20:56:54Z"
   },
   {
    "number": 126459,
@@ -32240,7 +32240,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-04T07:36:16Z",
-   "last_activity_at": "2026-12-04T16:57:03Z"
+   "last_activity_at": "2026-12-04T23:19:39Z"
   },
   {
    "number": 126577,
@@ -32466,6 +32466,24 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-24T17:14:16Z",
    "last_activity_at": "2026-12-03T17:28:27Z"
+  },
+  {
+   "number": 126851,
+   "title": "usb: usb_c: pe: deliver Vendor Defined Messages to the DPM",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126851",
+   "author": "anpetrovmeta",
+   "state": "open",
+   "created_at": "2026-11-23T23:21:38Z",
+   "labeled_at": "2026-12-04T22:50:06Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "USB",
+    "USB-C"
+   ],
+   "review_decision": "CHANGES_REQUESTED",
+   "first_review_at": "2026-12-04T23:20:49Z",
+   "last_activity_at": "2026-12-05T01:21:13Z"
   },
   {
    "number": 126872,
@@ -33786,7 +33804,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-02T22:04:08Z",
-   "last_activity_at": "2026-12-03T08:50:57Z"
+   "last_activity_at": "2026-12-04T22:51:23Z"
   },
   {
    "number": 128100,
@@ -33811,18 +33829,18 @@
    "title": "[Backport v4.4-branch] Bluetooth: HCI: Fix RX buffer length checks in five drivers",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128101",
    "author": "d3zd3z",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-02T22:37:42Z",
    "labeled_at": "2026-12-02T22:39:23Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-04T23:32:57Z",
+   "merged_at": "2026-12-04T23:32:57Z",
    "areas": [
     "Bluetooth",
     "Bluetooth HCI"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T22:40:24Z",
-   "last_activity_at": "2026-12-04T07:06:38Z"
+   "last_activity_at": "2026-12-04T23:33:01Z"
   },
   {
    "number": 128137,
@@ -34003,6 +34021,23 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-04T14:08:20Z",
    "last_activity_at": "2026-12-04T14:49:20Z"
+  },
+  {
+   "number": 128364,
+   "title": "drivers: spi: stm32: hold PM state lock during RTIO transfers",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128364",
+   "author": "lucagessi",
+   "state": "open",
+   "created_at": "2026-12-05T07:02:52Z",
+   "labeled_at": "2026-12-05T07:04:21Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "SPI"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-05T07:04:38Z"
   }
  ]
 }
