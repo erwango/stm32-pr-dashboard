@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T20:28:36Z",
- "watermark": "2026-12-05T19:28:36Z",
+ "generated_at": "2026-12-06T07:30:58Z",
+ "watermark": "2026-12-06T06:30:58Z",
  "prs": [
   {
    "number": 25085,
@@ -22838,7 +22838,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-08-18T10:06:42Z",
-   "last_activity_at": "2026-11-04T17:10:18Z"
+   "last_activity_at": "2026-12-06T00:44:58Z"
   },
   {
    "number": 116628,
@@ -27089,7 +27089,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-09-30T14:46:17Z",
-   "last_activity_at": "2026-11-05T11:39:09Z"
+   "last_activity_at": "2026-12-06T03:15:22Z"
   },
   {
    "number": 120828,
@@ -34055,6 +34055,27 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-05T14:39:23Z"
+  },
+  {
+   "number": 128398,
+   "title": "stm32: enabling of DCMI interface on STM32F7 series and STM32F769I_EVAL (new OV5640 camera shield)",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128398",
+   "author": "avolmat-st",
+   "state": "open",
+   "created_at": "2026-12-05T20:47:50Z",
+   "labeled_at": "2026-12-05T20:49:31Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs",
+    "Devicetree Binding",
+    "GPIO",
+    "Shields",
+    "Video"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-05T20:53:51Z"
   }
  ]
 }
