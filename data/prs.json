@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T20:29:50Z",
- "watermark": "2026-12-06T19:29:50Z",
+ "generated_at": "2026-12-07T08:08:07Z",
+ "watermark": "2026-12-07T07:08:07Z",
  "prs": [
   {
    "number": 25085,
@@ -13620,7 +13620,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-04-09T15:09:53Z",
-   "last_activity_at": "2026-12-02T00:54:42Z"
+   "last_activity_at": "2026-12-07T00:31:49Z"
   },
   {
    "number": 107035,
@@ -13684,7 +13684,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-05-07T08:57:39Z",
-   "last_activity_at": "2026-12-04T15:26:35Z"
+   "last_activity_at": "2026-12-07T05:13:14Z"
   },
   {
    "number": 107111,
@@ -26981,7 +26981,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-09-30T07:37:16Z",
-   "last_activity_at": "2026-12-06T11:52:15Z"
+   "last_activity_at": "2026-12-07T00:45:32Z"
   },
   {
    "number": 120774,
@@ -27034,7 +27034,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-03T17:08:52Z",
-   "last_activity_at": "2026-12-04T08:51:10Z"
+   "last_activity_at": "2026-12-07T08:06:55Z"
   },
   {
    "number": 120786,
@@ -28190,9 +28190,9 @@
     "Samples",
     "Tests"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-10-13T08:28:26Z",
-   "last_activity_at": "2026-12-04T13:07:47Z"
+   "last_activity_at": "2026-12-07T04:38:34Z"
   },
   {
    "number": 121484,
@@ -30146,10 +30146,10 @@
    "title": "canbus: isotp: reject classical CAN frames with DLC above 8",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123961",
    "author": "oliness",
-   "state": "open",
+   "state": "closed",
    "created_at": "2026-10-29T15:23:19Z",
    "labeled_at": "2026-10-29T19:49:57Z",
-   "closed_at": null,
+   "closed_at": "2026-12-07T00:44:11Z",
    "merged_at": null,
    "areas": [
     "CAN",
@@ -30157,7 +30157,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-10-29T17:38:09Z",
-   "last_activity_at": "2026-11-29T00:43:39Z"
+   "last_activity_at": "2026-12-07T00:44:11Z"
   },
   {
    "number": 123964,
@@ -30238,7 +30238,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-04T11:41:06Z",
-   "last_activity_at": "2026-11-06T10:43:51Z"
+   "last_activity_at": "2026-12-07T00:44:06Z"
   },
   {
    "number": 124066,
@@ -30881,7 +30881,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-11-06T07:40:49Z"
+   "last_activity_at": "2026-12-07T00:43:21Z"
   },
   {
    "number": 124851,
@@ -31223,7 +31223,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-11T00:48:41Z",
-   "last_activity_at": "2026-12-01T14:47:58Z"
+   "last_activity_at": "2026-12-07T00:51:13Z"
   },
   {
    "number": 125388,
@@ -32891,17 +32891,17 @@
    "title": "drivers: lora: enable STM32WL SMPS clock detection",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127168",
    "author": "ido-shafrir",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-11-26T06:55:50Z",
    "labeled_at": "2026-11-29T10:00:46Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-07T01:05:59Z",
+   "merged_at": "2026-12-07T01:05:59Z",
    "areas": [
     "LoRa"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-11-30T08:13:13Z",
-   "last_activity_at": "2026-12-06T11:11:35Z"
+   "last_activity_at": "2026-12-07T01:06:22Z"
   },
   {
    "number": 127175,
@@ -33594,7 +33594,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-01T15:12:58Z",
-   "last_activity_at": "2026-12-04T20:45:34Z"
+   "last_activity_at": "2026-12-07T08:06:32Z"
   },
   {
    "number": 127951,
@@ -33837,9 +33837,9 @@
     "Bluetooth",
     "Bluetooth HCI"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T22:40:20Z",
-   "last_activity_at": "2026-12-04T15:49:16Z"
+   "last_activity_at": "2026-12-07T07:32:39Z"
   },
   {
    "number": 128101,
@@ -33968,6 +33968,24 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-04T14:48:13Z",
    "last_activity_at": "2026-12-04T16:08:50Z"
+  },
+  {
+   "number": 128268,
+   "title": "drivers: flash: stm32u3: enable readout protection",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128268",
+   "author": "Gowtham1256",
+   "state": "open",
+   "created_at": "2026-12-04T11:27:21Z",
+   "labeled_at": "2026-12-07T03:13:07Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Flash",
+    "Tests"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-07T03:13:25Z"
   },
   {
    "number": 128279,
@@ -34129,9 +34147,46 @@
    "areas": [
     "Watchdog"
    ],
+   "review_decision": "APPROVED",
+   "first_review_at": "2026-12-07T02:49:35Z",
+   "last_activity_at": "2026-12-07T04:51:20Z"
+  },
+  {
+   "number": 128426,
+   "title": "drivers: lin: add STM32 USART LIN driver",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128426",
+   "author": "AlekseyMamontov",
+   "state": "open",
+   "created_at": "2026-12-06T21:02:03Z",
+   "labeled_at": "2026-12-06T21:03:26Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs",
+    "Devicetree Binding",
+    "LIN",
+    "Tests"
+   ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-06T10:59:54Z"
+   "last_activity_at": "2026-12-06T21:42:17Z"
+  },
+  {
+   "number": 128455,
+   "title": "drivers: flash: stm32l5x: use burst programming on STM32U5",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128455",
+   "author": "JordanYates",
+   "state": "open",
+   "created_at": "2026-12-07T07:32:29Z",
+   "labeled_at": "2026-12-07T07:33:53Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Flash"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-07T07:34:10Z"
   }
  ]
 }

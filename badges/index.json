@@ -67,6 +67,7 @@
   "Kconfig": "kconfig",
   "Kernel": "kernel",
   "LED": "led",
+  "LIN": "lin",
   "LVGL": "lvgl",
   "Linker Scripts": "linker-scripts",
   "LoRa": "lora",
