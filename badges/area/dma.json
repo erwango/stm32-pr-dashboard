@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
  "label": "DMA",
- "message": "8 open, median 24 d",
- "color": "001E91",
+ "message": "7 open, median 30 d",
+ "color": "FAD200",
  "labelColor": "B0B7B9",
  "cacheSeconds": 300
 }
