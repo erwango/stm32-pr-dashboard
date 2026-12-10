@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T11:20:18Z",
- "watermark": "2026-12-09T10:20:18Z",
+ "generated_at": "2026-12-10T02:59:44Z",
+ "watermark": "2026-12-10T01:59:44Z",
  "prs": [
   {
    "number": 25085,
@@ -13684,7 +13684,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-05-07T08:57:39Z",
-   "last_activity_at": "2026-12-07T05:13:14Z"
+   "last_activity_at": "2026-12-09T16:32:02Z"
   },
   {
    "number": 107111,
@@ -28412,7 +28412,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-11-09T11:24:41Z"
+   "last_activity_at": "2026-12-10T00:49:56Z"
   },
   {
    "number": 121645,
@@ -28429,7 +28429,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-11-09T11:25:26Z"
+   "last_activity_at": "2026-12-10T00:49:49Z"
   },
   {
    "number": 121647,
@@ -28446,7 +28446,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-11-09T11:25:40Z"
+   "last_activity_at": "2026-12-10T00:49:45Z"
   },
   {
    "number": 121650,
@@ -28480,7 +28480,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-10-08T17:46:12Z",
-   "last_activity_at": "2026-11-09T11:26:26Z"
+   "last_activity_at": "2026-12-10T00:49:36Z"
   },
   {
    "number": 121654,
@@ -28497,7 +28497,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-11-09T11:26:41Z"
+   "last_activity_at": "2026-12-10T00:49:31Z"
   },
   {
    "number": 121656,
@@ -28514,7 +28514,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-11-09T11:26:56Z"
+   "last_activity_at": "2026-12-10T00:49:27Z"
   },
   {
    "number": 121658,
@@ -28531,7 +28531,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-10-08T17:07:37Z",
-   "last_activity_at": "2026-11-09T11:27:12Z"
+   "last_activity_at": "2026-12-10T00:49:22Z"
   },
   {
    "number": 121659,
@@ -28548,7 +28548,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-11-09T11:27:19Z"
+   "last_activity_at": "2026-12-10T00:49:20Z"
   },
   {
    "number": 121660,
@@ -28565,7 +28565,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-11-09T11:27:32Z"
+   "last_activity_at": "2026-12-10T00:49:18Z"
   },
   {
    "number": 121662,
@@ -28690,7 +28690,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-09T08:12:21Z"
+   "last_activity_at": "2026-12-09T17:13:48Z"
   },
   {
    "number": 121832,
@@ -29448,7 +29448,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-09T03:01:40Z",
-   "last_activity_at": "2026-12-08T12:51:27Z"
+   "last_activity_at": "2026-12-09T17:53:58Z"
   },
   {
    "number": 122771,
@@ -29993,7 +29993,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T21:27:14Z",
-   "last_activity_at": "2026-12-08T22:53:54Z"
+   "last_activity_at": "2026-12-10T02:57:05Z"
   },
   {
    "number": 123771,
@@ -30347,7 +30347,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-02T14:33:13Z",
-   "last_activity_at": "2026-12-03T17:19:34Z"
+   "last_activity_at": "2026-12-09T16:07:01Z"
   },
   {
    "number": 124170,
@@ -30451,7 +30451,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-02T15:32:21Z",
-   "last_activity_at": "2026-11-09T11:05:43Z"
+   "last_activity_at": "2026-12-10T00:47:46Z"
   },
   {
    "number": 124326,
@@ -31857,8 +31857,8 @@
     "Flash"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-11-17T15:48:41Z"
+   "first_review_at": "2026-12-09T14:53:41Z",
+   "last_activity_at": "2026-12-09T14:53:41Z"
   },
   {
    "number": 126139,
@@ -32293,24 +32293,24 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T10:32:01Z",
-   "last_activity_at": "2026-12-08T15:47:36Z"
+   "last_activity_at": "2026-12-09T15:08:45Z"
   },
   {
    "number": 126578,
    "title": "STM32H7P: introduce RTC support",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126578",
    "author": "mathieuchopstm",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-11-20T16:49:18Z",
    "labeled_at": "2026-12-07T16:31:19Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-09T20:26:30Z",
+   "merged_at": "2026-12-09T20:26:30Z",
    "areas": [
     "Boards/SoCs"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-08T09:30:58Z",
-   "last_activity_at": "2026-12-08T15:20:29Z"
+   "last_activity_at": "2026-12-09T20:26:30Z"
   },
   {
    "number": 126584,
@@ -32516,9 +32516,9 @@
     "SPI",
     "Tests"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-11-24T17:14:16Z",
-   "last_activity_at": "2026-12-08T11:24:03Z"
+   "last_activity_at": "2026-12-09T21:36:18Z"
   },
   {
    "number": 126851,
@@ -32757,7 +32757,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-26T16:27:30Z",
-   "last_activity_at": "2026-12-09T09:33:45Z"
+   "last_activity_at": "2026-12-09T13:52:46Z"
   },
   {
    "number": 127096,
@@ -32960,7 +32960,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-30T14:18:33Z",
-   "last_activity_at": "2026-12-09T08:20:17Z"
+   "last_activity_at": "2026-12-09T22:04:19Z"
   },
   {
    "number": 127181,
@@ -32995,7 +32995,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-30T10:44:01Z",
-   "last_activity_at": "2026-12-07T09:09:30Z"
+   "last_activity_at": "2026-12-09T16:54:24Z"
   },
   {
    "number": 127196,
@@ -33630,7 +33630,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-01T15:12:58Z",
-   "last_activity_at": "2026-12-09T08:29:09Z"
+   "last_activity_at": "2026-12-09T16:44:43Z"
   },
   {
    "number": 127951,
@@ -33752,7 +33752,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-02T16:34:17Z",
-   "last_activity_at": "2026-12-09T08:32:38Z"
+   "last_activity_at": "2026-12-09T14:14:22Z"
   },
   {
    "number": 128017,
@@ -33843,6 +33843,24 @@
    "last_activity_at": "2026-12-04T18:17:31Z"
   },
   {
+   "number": 128056,
+   "title": "dts: bindings: ethernet: snps,dwmac: add DMA properties",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128056",
+   "author": "maass-hamburg",
+   "state": "open",
+   "created_at": "2026-12-02T16:38:52Z",
+   "labeled_at": "2026-12-09T12:41:02Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Devicetree Binding",
+    "Ethernet"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-09T12:42:52Z"
+  },
+  {
    "number": 128092,
    "title": "[Backport v4.4-branch] drivers: ethernet: stm32: Hold a packet reference in the TX context",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128092",
@@ -33911,7 +33929,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-03T07:43:12Z",
-   "last_activity_at": "2026-12-03T08:04:32Z"
+   "last_activity_at": "2026-12-09T19:46:48Z"
   },
   {
    "number": 128165,
@@ -33951,7 +33969,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-03T13:12:07Z",
-   "last_activity_at": "2026-12-09T11:19:25Z"
+   "last_activity_at": "2026-12-09T16:38:21Z"
   },
   {
    "number": 128193,
@@ -33968,7 +33986,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-07T16:49:50Z",
-   "last_activity_at": "2026-12-09T10:09:38Z"
+   "last_activity_at": "2026-12-09T20:42:20Z"
   },
   {
    "number": 128195,
@@ -34303,18 +34321,18 @@
    "title": "STM32G5: Introduce CAN support",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128515",
    "author": "juickar",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-07T15:01:41Z",
    "labeled_at": "2026-12-07T15:30:15Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-09T17:08:29Z",
+   "merged_at": "2026-12-09T17:08:29Z",
    "areas": [
     "Boards/SoCs",
     "CAN"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-07T15:39:17Z",
-   "last_activity_at": "2026-12-09T11:03:38Z"
+   "last_activity_at": "2026-12-09T17:08:29Z"
   },
   {
    "number": 128517,
@@ -34395,17 +34413,17 @@
    "title": "drivers: mspi: stm32: add missing include in shared header",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128536",
    "author": "mathieuchopstm",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-07T16:24:06Z",
    "labeled_at": "2026-12-07T16:25:35Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-09T20:27:53Z",
+   "merged_at": "2026-12-09T20:27:53Z",
    "areas": [
     "MSPI"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-07T16:34:12Z",
-   "last_activity_at": "2026-12-07T18:20:24Z"
+   "last_activity_at": "2026-12-09T20:27:54Z"
   },
   {
    "number": 128537,
@@ -34476,7 +34494,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-07T20:17:51Z",
-   "last_activity_at": "2026-12-08T09:15:40Z"
+   "last_activity_at": "2026-12-09T19:13:10Z"
   },
   {
    "number": 128588,
@@ -34599,9 +34617,9 @@
    "areas": [
     "Video"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-08T14:24:51Z",
-   "last_activity_at": "2026-12-09T09:58:30Z"
+   "last_activity_at": "2026-12-09T13:39:21Z"
   },
   {
    "number": 128679,
@@ -34738,8 +34756,8 @@
     "USB"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-09T07:51:17Z"
+   "first_review_at": "2026-12-09T17:32:48Z",
+   "last_activity_at": "2026-12-09T17:32:48Z"
   },
   {
    "number": 128768,
@@ -34757,6 +34775,156 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-09T10:18:19Z"
+  },
+  {
+   "number": 128787,
+   "title": "drivers: adc: stm32: skip VREFINT calibration on PM resume",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128787",
+   "author": "FrancescoCiminoST",
+   "state": "open",
+   "created_at": "2026-12-09T10:55:36Z",
+   "labeled_at": "2026-12-09T14:33:00Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "ADC"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-09T15:34:23Z",
+   "last_activity_at": "2026-12-09T18:28:54Z"
+  },
+  {
+   "number": 128803,
+   "title": "drivers: stm32: dma: stop reading direction and address increment from devicetree",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128803",
+   "author": "rgallaispou",
+   "state": "open",
+   "created_at": "2026-12-09T11:48:13Z",
+   "labeled_at": "2026-12-09T14:29:39Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "ADC",
+    "Boards/SoCs",
+    "I2C",
+    "Logging",
+    "SPI",
+    "Samples",
+    "Shields",
+    "Tests",
+    "UART"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-09T16:18:26Z"
+  },
+  {
+   "number": 128806,
+   "title": "drivers: gpio: make `gpio_xxx_config` as `const`",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128806",
+   "author": "ndrs-pst",
+   "state": "open",
+   "created_at": "2026-12-09T12:17:36Z",
+   "labeled_at": "2026-12-09T12:19:45Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "GPIO"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-09T12:29:34Z",
+   "last_activity_at": "2026-12-09T12:29:34Z"
+  },
+  {
+   "number": 128820,
+   "title": "drivers: ethernet: phy: take RGMII delays from the MAC's phy-connection-type",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128820",
+   "author": "maass-hamburg",
+   "state": "open",
+   "created_at": "2026-12-09T13:30:58Z",
+   "labeled_at": "2026-12-09T14:48:13Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs",
+    "Devicetree Binding",
+    "Ethernet"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-09T14:49:36Z"
+  },
+  {
+   "number": 128822,
+   "title": "drivers: clock_control: stm32u3/u5: turn off unused oscillators",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128822",
+   "author": "mrv96",
+   "state": "open",
+   "created_at": "2026-12-09T13:51:37Z",
+   "labeled_at": "2026-12-09T13:53:34Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Clock Control"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-09T15:52:45Z",
+   "last_activity_at": "2026-12-09T17:04:45Z"
+  },
+  {
+   "number": 128831,
+   "title": "boards: st: stm32mp215f_dk: fix USER2 button polarity",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128831",
+   "author": "mariopaja",
+   "state": "open",
+   "created_at": "2026-12-09T14:33:01Z",
+   "labeled_at": "2026-12-09T14:34:39Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs"
+   ],
+   "review_decision": "APPROVED",
+   "first_review_at": "2026-12-09T14:37:27Z",
+   "last_activity_at": "2026-12-09T16:07:58Z"
+  },
+  {
+   "number": 128857,
+   "title": "drivers: video: stm32_venc: code fixes + new input format support",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128857",
+   "author": "avolmat-st",
+   "state": "open",
+   "created_at": "2026-12-09T16:47:04Z",
+   "labeled_at": "2026-12-09T16:48:48Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Video"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-09T16:49:07Z"
+  },
+  {
+   "number": 128859,
+   "title": "boards: st: stm32f769i_disco: move quadspi to MSPI controller",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128859",
+   "author": "filipembedded",
+   "state": "open",
+   "created_at": "2026-12-09T16:57:36Z",
+   "labeled_at": "2026-12-09T16:59:05Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs",
+    "Build System",
+    "Linker Scripts",
+    "MSPI",
+    "Samples"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-09T16:59:27Z"
   }
  ]
 }
