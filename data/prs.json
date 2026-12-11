@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T22:41:35Z",
- "watermark": "2026-12-10T21:41:35Z",
+ "generated_at": "2026-12-11T15:04:18Z",
+ "watermark": "2026-12-11T14:04:18Z",
  "prs": [
   {
    "number": 25085,
@@ -19562,7 +19562,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-07-02T11:00:56Z",
-   "last_activity_at": "2026-12-03T12:54:54Z"
+   "last_activity_at": "2026-12-11T11:05:06Z"
   },
   {
    "number": 112603,
@@ -25782,7 +25782,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-13T16:00:22Z",
-   "last_activity_at": "2026-12-10T21:01:22Z"
+   "last_activity_at": "2026-12-11T06:57:17Z"
   },
   {
    "number": 119781,
@@ -27056,17 +27056,17 @@
    "title": "boards: st: stm32h7b3i_dk: enable the dma2d node",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/120757",
    "author": "oliverhuahua",
-   "state": "open",
+   "state": "closed",
    "created_at": "2026-09-30T02:21:49Z",
    "labeled_at": "2026-09-30T02:23:07Z",
-   "closed_at": null,
+   "closed_at": "2026-12-11T00:48:43Z",
    "merged_at": null,
    "areas": [
     "Boards/SoCs"
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-09-30T07:43:25Z",
-   "last_activity_at": "2026-12-03T00:57:49Z"
+   "last_activity_at": "2026-12-11T00:48:43Z"
   },
   {
    "number": 120767,
@@ -28331,7 +28331,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-10-07T14:14:26Z",
-   "last_activity_at": "2026-11-10T10:36:57Z"
+   "last_activity_at": "2026-12-11T00:48:26Z"
   },
   {
    "number": 121492,
@@ -28740,7 +28740,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-10T12:50:18Z"
+   "last_activity_at": "2026-12-11T00:48:11Z"
   },
   {
    "number": 121810,
@@ -28759,7 +28759,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-10T12:52:19Z"
+   "last_activity_at": "2026-12-11T00:48:10Z"
   },
   {
    "number": 121812,
@@ -30081,7 +30081,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T21:27:14Z",
-   "last_activity_at": "2026-12-10T21:50:03Z"
+   "last_activity_at": "2026-12-11T05:26:49Z"
   },
   {
    "number": 123771,
@@ -32760,7 +32760,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-30T10:43:08Z",
-   "last_activity_at": "2026-12-04T17:57:07Z"
+   "last_activity_at": "2026-12-11T12:06:54Z"
   },
   {
    "number": 127038,
@@ -33030,7 +33030,7 @@
   },
   {
    "number": 127175,
-   "title": "media: introduction of zephyr common pixel-formats",
+   "title": "pixel: introduction of zephyr common pixel-formats",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127175",
    "author": "avolmat-st",
    "state": "open",
@@ -33049,7 +33049,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-30T14:18:33Z",
-   "last_activity_at": "2026-12-10T21:01:02Z"
+   "last_activity_at": "2026-12-11T14:36:00Z"
   },
   {
    "number": 127181,
@@ -33084,7 +33084,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-30T10:44:01Z",
-   "last_activity_at": "2026-12-09T16:54:24Z"
+   "last_activity_at": "2026-12-11T06:09:09Z"
   },
   {
    "number": 127196,
@@ -33340,7 +33340,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-30T09:29:27Z",
-   "last_activity_at": "2026-12-10T16:20:46Z"
+   "last_activity_at": "2026-12-11T08:07:47Z"
   },
   {
    "number": 127375,
@@ -33650,7 +33650,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-01T09:31:01Z",
-   "last_activity_at": "2026-12-10T21:16:48Z"
+   "last_activity_at": "2026-12-10T23:43:16Z"
   },
   {
    "number": 127798,
@@ -33962,9 +33962,9 @@
    "areas": [
     "Ethernet"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-02T22:04:08Z",
-   "last_activity_at": "2026-12-10T08:31:55Z"
+   "last_activity_at": "2026-12-11T07:52:52Z"
   },
   {
    "number": 128100,
@@ -34058,7 +34058,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-03T13:12:07Z",
-   "last_activity_at": "2026-12-09T16:38:21Z"
+   "last_activity_at": "2026-12-11T09:57:58Z"
   },
   {
    "number": 128193,
@@ -34313,7 +34313,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-07T08:22:19Z",
-   "last_activity_at": "2026-12-08T17:32:28Z"
+   "last_activity_at": "2026-12-11T04:06:04Z"
   },
   {
    "number": 128455,
@@ -34389,11 +34389,11 @@
    "title": "boards: st: default supported SDMMC boards to the new SDHC driver",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128514",
    "author": "djiatsaf-st",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-07T14:52:37Z",
    "labeled_at": "2026-12-07T14:54:19Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-11T09:51:07Z",
+   "merged_at": "2026-12-11T09:51:07Z",
    "areas": [
     "Boards/SoCs",
     "Disk Access",
@@ -34403,7 +34403,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-07T15:21:48Z",
-   "last_activity_at": "2026-12-10T20:22:51Z"
+   "last_activity_at": "2026-12-11T09:51:07Z"
   },
   {
    "number": 128515,
@@ -34605,7 +34605,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-10T20:53:43Z"
+   "last_activity_at": "2026-12-11T06:49:23Z"
   },
   {
    "number": 128615,
@@ -34776,9 +34776,9 @@
     "ADC",
     "Sensors"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-08T15:47:19Z",
-   "last_activity_at": "2026-12-08T17:21:55Z"
+   "last_activity_at": "2026-12-11T09:07:40Z"
   },
   {
    "number": 128691,
@@ -34803,17 +34803,17 @@
    "title": "boards: st: nucleo_c542rc: enable RNG, CRC, IWDG and RTC",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128721",
    "author": "oeduhm",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-09T00:57:18Z",
    "labeled_at": "2026-12-09T00:59:06Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-11T12:21:30Z",
+   "merged_at": "2026-12-11T12:21:30Z",
    "areas": [
     "Boards/SoCs"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-09T08:02:33Z",
-   "last_activity_at": "2026-12-09T08:02:33Z"
+   "last_activity_at": "2026-12-11T12:21:59Z"
   },
   {
    "number": 128735,
@@ -34879,9 +34879,9 @@
    "areas": [
     "ADC"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-09T15:34:23Z",
-   "last_activity_at": "2026-12-10T19:00:03Z"
+   "last_activity_at": "2026-12-11T09:43:08Z"
   },
   {
    "number": 128803,
@@ -34906,7 +34906,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-10T09:54:42Z",
-   "last_activity_at": "2026-12-10T16:02:34Z"
+   "last_activity_at": "2026-12-11T14:54:20Z"
   },
   {
    "number": 128806,
@@ -34921,9 +34921,9 @@
    "areas": [
     "GPIO"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-09T12:29:34Z",
-   "last_activity_at": "2026-12-09T12:29:34Z"
+   "last_activity_at": "2026-12-11T05:21:28Z"
   },
   {
    "number": 128820,
@@ -35012,9 +35012,9 @@
     "MSPI",
     "Samples"
    ],
-   "review_decision": "APPROVED",
+   "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-10T12:30:22Z",
-   "last_activity_at": "2026-12-10T16:14:06Z"
+   "last_activity_at": "2026-12-11T13:00:01Z"
   },
   {
    "number": 129017,
@@ -35029,9 +35029,9 @@
    "areas": [
     "Boards/SoCs"
    ],
-   "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-10T17:33:28Z"
+   "review_decision": "APPROVED",
+   "first_review_at": "2026-12-11T07:46:12Z",
+   "last_activity_at": "2026-12-11T13:57:23Z"
   },
   {
    "number": 129031,
@@ -35064,8 +35064,25 @@
     "SPI"
    ],
    "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-11T07:48:12Z",
+   "last_activity_at": "2026-12-11T07:49:12Z"
+  },
+  {
+   "number": 129042,
+   "title": "drivers: flash: stm32wba_fm: handle unaligned source buffers and errno",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129042",
+   "author": "snic-sowbar",
+   "state": "open",
+   "created_at": "2026-12-10T17:43:15Z",
+   "labeled_at": "2026-12-11T14:31:58Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Flash"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-10T17:36:50Z"
+   "last_activity_at": "2026-12-11T14:32:16Z"
   },
   {
    "number": 129048,
@@ -35101,6 +35118,57 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-10T21:16:21Z"
+  },
+  {
+   "number": 129118,
+   "title": "[Backport v3.7-branch] drivers: can: stm32: fix bxCAN RQCP clearing",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129118",
+   "author": "github-actions",
+   "state": "open",
+   "created_at": "2026-12-11T10:22:28Z",
+   "labeled_at": "2026-12-11T10:27:03Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "CAN"
+   ],
+   "review_decision": "APPROVED",
+   "first_review_at": "2026-12-11T10:25:46Z",
+   "last_activity_at": "2026-12-11T14:38:38Z"
+  },
+  {
+   "number": 129119,
+   "title": "[Backport v4.4-branch] drivers: can: stm32: fix bxCAN RQCP clearing",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129119",
+   "author": "github-actions",
+   "state": "open",
+   "created_at": "2026-12-11T10:22:46Z",
+   "labeled_at": "2026-12-11T10:27:11Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "CAN"
+   ],
+   "review_decision": "APPROVED",
+   "first_review_at": "2026-12-11T10:30:04Z",
+   "last_activity_at": "2026-12-11T14:38:53Z"
+  },
+  {
+   "number": 129145,
+   "title": "drivers: comparator: stm32: only configure kernel clock when defined",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129145",
+   "author": "PaulSchaetzle",
+   "state": "open",
+   "created_at": "2026-12-11T13:48:49Z",
+   "labeled_at": "2026-12-11T13:50:27Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Comparator"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-11T13:50:42Z"
   }
  ]
 }
