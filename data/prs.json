@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T04:25:13Z",
- "watermark": "2026-12-13T03:25:13Z",
+ "generated_at": "2026-12-13T21:33:44Z",
+ "watermark": "2026-12-13T20:33:44Z",
  "prs": [
   {
    "number": 25085,
@@ -9412,7 +9412,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-01-29T20:08:16Z",
-   "last_activity_at": "2026-12-10T19:04:05Z"
+   "last_activity_at": "2026-12-13T05:16:56Z"
   },
   {
    "number": 103204,
@@ -19919,7 +19919,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-07-08T14:50:04Z",
-   "last_activity_at": "2026-12-08T13:06:57Z"
+   "last_activity_at": "2026-12-13T18:47:44Z"
   },
   {
    "number": 112858,
@@ -29228,7 +29228,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-10-17T11:32:49Z",
-   "last_activity_at": "2026-12-08T10:25:44Z"
+   "last_activity_at": "2026-12-13T18:50:31Z"
   },
   {
    "number": 122360,
@@ -33049,7 +33049,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-30T14:18:33Z",
-   "last_activity_at": "2026-12-11T14:36:00Z"
+   "last_activity_at": "2026-12-13T20:13:51Z"
   },
   {
    "number": 127181,
@@ -34906,7 +34906,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-10T09:54:42Z",
-   "last_activity_at": "2026-12-11T20:10:41Z"
+   "last_activity_at": "2026-12-13T20:54:39Z"
   },
   {
    "number": 128806,
@@ -34923,7 +34923,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-09T12:29:34Z",
-   "last_activity_at": "2026-12-12T14:54:32Z"
+   "last_activity_at": "2026-12-13T15:04:32Z"
   },
   {
    "number": 128820,
@@ -35299,6 +35299,94 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-12T17:01:21Z"
+  },
+  {
+   "number": 129317,
+   "title": "drivers: flash: stm32: use the HAL2 option byte keys",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129317",
+   "author": "filipembedded",
+   "state": "open",
+   "created_at": "2026-12-13T09:06:22Z",
+   "labeled_at": "2026-12-13T09:07:41Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Flash"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-13T09:07:57Z"
+  },
+  {
+   "number": 129321,
+   "title": "drivers: flash: stm32_qspi: fix chip select high time shift",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129321",
+   "author": "yanzhongsan",
+   "state": "open",
+   "created_at": "2026-12-13T11:02:25Z",
+   "labeled_at": "2026-12-13T11:03:50Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Flash"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-13T11:04:06Z"
+  },
+  {
+   "number": 129324,
+   "title": "drivers: disk: sdmmc_stm32: fix SD card lockup after DMA reads and errors",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129324",
+   "author": "youaissa",
+   "state": "open",
+   "created_at": "2026-12-13T13:07:01Z",
+   "labeled_at": "2026-12-13T13:08:45Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Disk Access"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-13T13:09:01Z"
+  },
+  {
+   "number": 129327,
+   "title": "drivers: spi: stm32: release PM lock after async transfer",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129327",
+   "author": "hp-8472",
+   "state": "open",
+   "created_at": "2026-12-13T13:46:27Z",
+   "labeled_at": "2026-12-13T13:48:02Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "SPI"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-13T13:48:18Z"
+  },
+  {
+   "number": 129328,
+   "title": "boards: st: nucleo_f446re: enable ADC, DAC and watchdog",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129328",
+   "author": "hp-8472",
+   "state": "open",
+   "created_at": "2026-12-13T13:47:13Z",
+   "labeled_at": "2026-12-13T13:48:46Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "ADC",
+    "Boards/SoCs",
+    "DAC",
+    "Tests"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-13T13:49:03Z"
   }
  ]
 }
