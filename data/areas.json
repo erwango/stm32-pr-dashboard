@@ -93,7 +93,6 @@
     "uart",
     "usb",
     "usb-c",
-    "video",
     "virtio",
     "virtualization",
     "w1",
