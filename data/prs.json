@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T13:55:27Z",
- "watermark": "2026-12-15T12:55:27Z",
+ "generated_at": "2026-12-16T08:33:13Z",
+ "watermark": "2026-12-16T07:33:13Z",
  "prs": [
   {
    "number": 25085,
@@ -17367,7 +17367,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-06-19T06:32:09Z",
-   "last_activity_at": "2026-12-14T16:28:05Z"
+   "last_activity_at": "2026-12-16T04:41:50Z"
   },
   {
    "number": 110582,
@@ -25782,7 +25782,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-13T16:00:22Z",
-   "last_activity_at": "2026-12-14T11:59:42Z"
+   "last_activity_at": "2026-12-15T14:15:36Z"
   },
   {
    "number": 119781,
@@ -29417,7 +29417,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-10-22T07:15:25Z",
-   "last_activity_at": "2026-11-15T08:12:30Z"
+   "last_activity_at": "2026-12-16T00:40:41Z"
   },
   {
    "number": 122560,
@@ -30081,7 +30081,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T21:27:14Z",
-   "last_activity_at": "2026-12-12T02:59:04Z"
+   "last_activity_at": "2026-12-15T23:38:44Z"
   },
   {
    "number": 123771,
@@ -30307,7 +30307,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-01T15:03:49Z",
-   "last_activity_at": "2026-12-15T13:42:25Z"
+   "last_activity_at": "2026-12-15T17:20:39Z"
   },
   {
    "number": 124044,
@@ -30382,7 +30382,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-03T07:27:01Z",
-   "last_activity_at": "2026-12-15T13:55:31Z"
+   "last_activity_at": "2026-12-16T07:53:15Z"
   },
   {
    "number": 124093,
@@ -30453,7 +30453,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-02T16:04:41Z",
-   "last_activity_at": "2026-12-15T13:13:16Z"
+   "last_activity_at": "2026-12-16T08:30:58Z"
   },
   {
    "number": 124174,
@@ -31222,7 +31222,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-16T14:39:00Z",
-   "last_activity_at": "2026-11-20T08:31:12Z"
+   "last_activity_at": "2026-12-16T03:20:37Z"
   },
   {
    "number": 125337,
@@ -31402,8 +31402,8 @@
     "Tests"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-15T13:46:55Z"
+   "first_review_at": "2026-12-15T14:18:00Z",
+   "last_activity_at": "2026-12-15T19:08:36Z"
   },
   {
    "number": 125714,
@@ -31956,17 +31956,17 @@
    "title": "drivers: flash: stm32_qspi: handle memmap ex op",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126133",
    "author": "andreagilardoni",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-11-17T15:18:31Z",
    "labeled_at": "2026-11-17T15:19:55Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-15T18:02:33Z",
+   "merged_at": "2026-12-15T18:02:33Z",
    "areas": [
     "Flash"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-09T14:53:41Z",
-   "last_activity_at": "2026-12-10T11:05:48Z"
+   "last_activity_at": "2026-12-15T18:02:33Z"
   },
   {
    "number": 126139,
@@ -32345,7 +32345,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-20T16:21:14Z",
-   "last_activity_at": "2026-12-14T17:15:40Z"
+   "last_activity_at": "2026-12-15T15:24:38Z"
   },
   {
    "number": 126573,
@@ -32402,7 +32402,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T10:32:01Z",
-   "last_activity_at": "2026-12-15T12:13:46Z"
+   "last_activity_at": "2026-12-15T15:10:11Z"
   },
   {
    "number": 126578,
@@ -33104,7 +33104,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-30T10:44:01Z",
-   "last_activity_at": "2026-12-11T06:09:09Z"
+   "last_activity_at": "2026-12-15T14:04:05Z"
   },
   {
    "number": 127196,
@@ -33861,7 +33861,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-02T16:34:17Z",
-   "last_activity_at": "2026-12-09T14:14:22Z"
+   "last_activity_at": "2026-12-15T14:24:32Z"
   },
   {
    "number": 128017,
@@ -34038,7 +34038,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-03T07:43:12Z",
-   "last_activity_at": "2026-12-09T19:46:48Z"
+   "last_activity_at": "2026-12-15T23:29:01Z"
   },
   {
    "number": 128165,
@@ -34078,7 +34078,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-03T13:12:07Z",
-   "last_activity_at": "2026-12-15T11:01:58Z"
+   "last_activity_at": "2026-12-15T16:07:09Z"
   },
   {
    "number": 128193,
@@ -34095,7 +34095,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T16:49:50Z",
-   "last_activity_at": "2026-12-15T13:44:34Z"
+   "last_activity_at": "2026-12-16T08:23:50Z"
   },
   {
    "number": 128195,
@@ -34114,7 +34114,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-03T16:38:42Z"
+   "last_activity_at": "2026-12-16T07:55:24Z"
   },
   {
    "number": 128262,
@@ -34266,15 +34266,21 @@
    "closed_at": null,
    "merged_at": null,
    "areas": [
+    "ADC",
     "Boards/SoCs",
+    "DMA",
     "Devicetree Binding",
     "GPIO",
+    "SPI",
+    "Samples",
     "Shields",
+    "Tests",
+    "UART",
     "Video"
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-07T10:10:33Z",
-   "last_activity_at": "2026-12-14T08:18:28Z"
+   "last_activity_at": "2026-12-15T16:47:11Z"
   },
   {
    "number": 128407,
@@ -34333,7 +34339,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T08:22:19Z",
-   "last_activity_at": "2026-12-15T11:11:12Z"
+   "last_activity_at": "2026-12-15T19:23:35Z"
   },
   {
    "number": 128455,
@@ -34385,7 +34391,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-08T09:27:44Z",
-   "last_activity_at": "2026-12-10T15:36:13Z"
+   "last_activity_at": "2026-12-15T14:41:13Z"
   },
   {
    "number": 128510,
@@ -34747,7 +34753,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-14T14:45:26Z",
-   "last_activity_at": "2026-12-15T06:11:27Z"
+   "last_activity_at": "2026-12-15T16:57:45Z"
   },
   {
    "number": 128683,
@@ -34850,8 +34856,8 @@
     "Boards/SoCs"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-15T13:28:10Z"
+   "first_review_at": "2026-12-16T07:34:41Z",
+   "last_activity_at": "2026-12-16T07:34:42Z"
   },
   {
    "number": 128742,
@@ -34868,7 +34874,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-09T17:32:48Z",
-   "last_activity_at": "2026-12-15T13:50:12Z"
+   "last_activity_at": "2026-12-16T07:39:01Z"
   },
   {
    "number": 128768,
@@ -34909,11 +34915,11 @@
    "title": "drivers: stm32: dma: stop reading direction and address increment from devicetree",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128803",
    "author": "rgallaispou",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-09T11:48:13Z",
    "labeled_at": "2026-12-09T14:29:39Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-15T14:11:47Z",
+   "merged_at": "2026-12-15T14:11:47Z",
    "areas": [
     "ADC",
     "Boards/SoCs",
@@ -34927,7 +34933,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-10T09:54:42Z",
-   "last_activity_at": "2026-12-15T13:11:54Z"
+   "last_activity_at": "2026-12-15T14:33:17Z"
   },
   {
    "number": 128806,
@@ -35059,17 +35065,17 @@
    "title": "[Backport v4.5-branch] boards: st: b_u585i_iot02a: TF-M BL2 verified boot key PEM files paths",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129031",
    "author": "github-actions",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-10T16:38:52Z",
    "labeled_at": "2026-12-10T19:52:06Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-16T08:20:52Z",
+   "merged_at": "2026-12-16T08:20:52Z",
    "areas": [
     "Boards/SoCs"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-10T19:51:12Z",
-   "last_activity_at": "2026-12-15T13:49:48Z"
+   "last_activity_at": "2026-12-16T08:20:55Z"
   },
   {
    "number": 129041,
@@ -35103,7 +35109,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-11T14:32:16Z"
+   "last_activity_at": "2026-12-15T15:35:02Z"
   },
   {
    "number": 129048,
@@ -35242,9 +35248,9 @@
     "DMA",
     "I2S"
    ],
-   "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-11T21:40:10Z"
+   "review_decision": "APPROVED",
+   "first_review_at": "2026-12-15T15:26:30Z",
+   "last_activity_at": "2026-12-15T15:30:28Z"
   },
   {
    "number": 129200,
@@ -35336,7 +35342,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-14T23:47:46Z"
+   "last_activity_at": "2026-12-15T20:41:37Z"
   },
   {
    "number": 129321,
@@ -35353,7 +35359,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-13T11:04:06Z"
+   "last_activity_at": "2026-12-15T14:33:46Z"
   },
   {
    "number": 129324,
@@ -35370,7 +35376,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-14T08:33:25Z",
-   "last_activity_at": "2026-12-15T07:42:43Z"
+   "last_activity_at": "2026-12-15T16:55:58Z"
   },
   {
    "number": 129327,
@@ -35386,8 +35392,8 @@
     "SPI"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-13T13:48:18Z"
+   "first_review_at": "2026-12-15T14:42:29Z",
+   "last_activity_at": "2026-12-15T14:42:30Z"
   },
   {
    "number": 129328,
@@ -35462,8 +35468,8 @@
     "Timer"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-14T13:32:15Z"
+   "first_review_at": "2026-12-16T05:30:49Z",
+   "last_activity_at": "2026-12-16T08:02:59Z"
   },
   {
    "number": 129499,
@@ -35514,7 +35520,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-15T10:12:53Z",
-   "last_activity_at": "2026-12-15T10:12:53Z"
+   "last_activity_at": "2026-12-15T16:02:51Z"
   },
   {
    "number": 129580,
@@ -35549,6 +35555,98 @@
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-15T13:22:48Z",
    "last_activity_at": "2026-12-15T13:22:48Z"
+  },
+  {
+   "number": 129606,
+   "title": "drivers: stm32: dma: cleanup data size from device-tree",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129606",
+   "author": "rgallaispou",
+   "state": "open",
+   "created_at": "2026-12-15T14:12:08Z",
+   "labeled_at": "2026-12-15T14:48:59Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "ADC",
+    "Boards/SoCs",
+    "Flash",
+    "MSPI",
+    "SPI",
+    "Samples",
+    "Tests",
+    "Video"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-15T17:04:33Z",
+   "last_activity_at": "2026-12-15T17:12:11Z"
+  },
+  {
+   "number": 129642,
+   "title": "stm32: PSA crypto drivers: fixes for AES/Hash",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129642",
+   "author": "etienne-lms",
+   "state": "open",
+   "created_at": "2026-12-15T17:35:13Z",
+   "labeled_at": "2026-12-15T17:40:15Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Unclassified"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-15T18:22:14Z",
+   "last_activity_at": "2026-12-15T18:22:14Z"
+  },
+  {
+   "number": 129643,
+   "title": "modules: stm32: Integrate STM32 PSA Crypto drivers for ECDH/ECDSA",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129643",
+   "author": "etienne-lms",
+   "state": "open",
+   "created_at": "2026-12-15T17:35:25Z",
+   "labeled_at": "2026-12-15T17:42:49Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Unclassified"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-15T17:43:06Z"
+  },
+  {
+   "number": 129731,
+   "title": "drivers: flash: stm32: xspi: Perform cache management when relocated",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129731",
+   "author": "juickar",
+   "state": "open",
+   "created_at": "2026-12-16T07:55:50Z",
+   "labeled_at": "2026-12-16T07:57:25Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Flash"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-16T07:57:43Z"
+  },
+  {
+   "number": 129732,
+   "title": "boards: st: nucleo_g564re: Remove invalid usb feature",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129732",
+   "author": "juickar",
+   "state": "open",
+   "created_at": "2026-12-16T08:07:33Z",
+   "labeled_at": "2026-12-16T08:09:16Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-16T08:09:28Z"
   }
  ]
 }
