@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T05:50:57Z",
- "watermark": "2026-12-17T04:50:57Z",
+ "generated_at": "2026-12-17T13:01:46Z",
+ "watermark": "2026-12-17T12:01:46Z",
  "prs": [
   {
    "number": 25085,
@@ -25043,7 +25043,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-09-14T09:48:31Z",
-   "last_activity_at": "2026-11-16T09:28:33Z"
+   "last_activity_at": "2026-12-17T12:21:57Z"
   },
   {
    "number": 118909,
@@ -30349,11 +30349,11 @@
    "title": "display: move display drivers/dts/bindings to usage of the PIX_FMT_ provided formats",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123977",
    "author": "avolmat-st",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-10-29T20:16:06Z",
    "labeled_at": "2026-10-30T08:13:45Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-17T10:44:51Z",
+   "merged_at": "2026-12-17T10:44:50Z",
    "areas": [
     "Boards/SoCs",
     "Devicetree",
@@ -30368,7 +30368,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-11-01T15:03:49Z",
-   "last_activity_at": "2026-12-16T20:58:14Z"
+   "last_activity_at": "2026-12-17T10:44:51Z"
   },
   {
    "number": 124044,
@@ -30496,7 +30496,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-02T14:33:13Z",
-   "last_activity_at": "2026-12-09T16:07:01Z"
+   "last_activity_at": "2026-12-17T09:56:49Z"
   },
   {
    "number": 124170,
@@ -31300,7 +31300,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-07T17:12:11Z",
-   "last_activity_at": "2026-12-07T17:12:11Z"
+   "last_activity_at": "2026-12-17T09:38:21Z"
   },
   {
    "number": 125342,
@@ -32463,7 +32463,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T10:32:01Z",
-   "last_activity_at": "2026-12-16T19:22:29Z"
+   "last_activity_at": "2026-12-17T08:05:43Z"
   },
   {
    "number": 126578,
@@ -32836,7 +32836,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-28T12:11:32Z",
-   "last_activity_at": "2026-11-28T12:11:32Z"
+   "last_activity_at": "2026-12-17T09:38:13Z"
   },
   {
    "number": 126960,
@@ -33195,11 +33195,13 @@
    "merged_at": null,
    "areas": [
     "Boards/SoCs",
-    "SPI"
+    "Power Management",
+    "SPI",
+    "Tests"
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-30T10:44:01Z",
-   "last_activity_at": "2026-12-15T14:04:05Z"
+   "last_activity_at": "2026-12-17T12:32:38Z"
   },
   {
    "number": 127196,
@@ -34062,7 +34064,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-10T09:46:03Z",
-   "last_activity_at": "2026-12-17T05:35:19Z"
+   "last_activity_at": "2026-12-17T10:36:10Z"
   },
   {
    "number": 128092,
@@ -34278,7 +34280,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-08T09:08:11Z",
-   "last_activity_at": "2026-12-16T16:09:17Z"
+   "last_activity_at": "2026-12-17T11:12:45Z"
   },
   {
    "number": 128292,
@@ -34434,7 +34436,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T08:22:19Z",
-   "last_activity_at": "2026-12-17T01:57:04Z"
+   "last_activity_at": "2026-12-17T12:51:24Z"
   },
   {
    "number": 128455,
@@ -34984,9 +34986,9 @@
    "areas": [
     "Disk Access"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-10T16:28:05Z",
-   "last_activity_at": "2026-12-10T16:28:06Z"
+   "last_activity_at": "2026-12-17T11:33:44Z"
   },
   {
    "number": 128787,
@@ -35064,7 +35066,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-09T14:49:36Z"
+   "last_activity_at": "2026-12-17T12:26:15Z"
   },
   {
    "number": 128822,
@@ -35551,18 +35553,18 @@
    "title": "drivers: timer: arm_arch: add an option to limit the compare range",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129469",
    "author": "BernardPuel",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-14T13:23:19Z",
    "labeled_at": "2026-12-14T13:25:05Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-17T10:46:31Z",
+   "merged_at": "2026-12-17T10:46:31Z",
    "areas": [
     "Boards/SoCs",
     "Timer"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-16T05:30:49Z",
-   "last_activity_at": "2026-12-17T05:15:58Z"
+   "last_activity_at": "2026-12-17T10:46:31Z"
   },
   {
    "number": 129499,
@@ -35674,7 +35676,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-15T17:04:33Z",
-   "last_activity_at": "2026-12-16T22:02:30Z"
+   "last_activity_at": "2026-12-17T12:12:48Z"
   },
   {
    "number": 129642,
@@ -35827,7 +35829,44 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-16T22:17:30Z",
-   "last_activity_at": "2026-12-16T23:00:13Z"
+   "last_activity_at": "2026-12-17T11:09:21Z"
+  },
+  {
+   "number": 129917,
+   "title": "stm32: Add mspi support for stm2wba2 SoCs",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129917",
+   "author": "erwango",
+   "state": "open",
+   "created_at": "2026-12-17T10:53:59Z",
+   "labeled_at": "2026-12-17T10:55:25Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs",
+    "Devicetree Binding",
+    "MSPI",
+    "Tests"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-17T11:22:29Z"
+  },
+  {
+   "number": 129918,
+   "title": "west.yml: hal: stm32: Point to stm32cube update for v4.6.0",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129918",
+   "author": "erwango",
+   "state": "open",
+   "created_at": "2026-12-17T10:56:09Z",
+   "labeled_at": "2026-12-17T10:57:49Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Unclassified"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-17T10:58:04Z"
   }
  ]
 }
