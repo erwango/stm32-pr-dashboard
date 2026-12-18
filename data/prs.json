@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T22:04:10Z",
- "watermark": "2026-12-17T21:04:10Z",
+ "generated_at": "2026-12-18T05:21:37Z",
+ "watermark": "2026-12-18T04:21:37Z",
  "prs": [
   {
    "number": 25085,
@@ -22136,7 +22136,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-09-11T12:35:14Z",
-   "last_activity_at": "2026-12-04T21:44:16Z"
+   "last_activity_at": "2026-12-17T23:05:55Z"
   },
   {
    "number": 115456,
@@ -28687,34 +28687,34 @@
    "title": "drivers: spi: tolerate -ENOTSUP from clock_control_off()",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121659",
    "author": "krystian-hebel",
-   "state": "open",
+   "state": "closed",
    "created_at": "2026-10-08T16:45:57Z",
    "labeled_at": "2026-10-08T16:47:31Z",
-   "closed_at": null,
+   "closed_at": "2026-12-18T00:39:34Z",
    "merged_at": null,
    "areas": [
     "SPI"
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-10T00:49:20Z"
+   "last_activity_at": "2026-12-18T00:39:34Z"
   },
   {
    "number": 121660,
    "title": "drivers: usb: tolerate -ENOTSUP from clock_control_off()",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121660",
    "author": "krystian-hebel",
-   "state": "open",
+   "state": "closed",
    "created_at": "2026-10-08T16:46:28Z",
    "labeled_at": "2026-10-08T16:47:59Z",
-   "closed_at": null,
+   "closed_at": "2026-12-18T00:39:33Z",
    "merged_at": null,
    "areas": [
     "USB"
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-10T00:49:18Z"
+   "last_activity_at": "2026-12-18T00:39:33Z"
   },
   {
    "number": 121662,
@@ -30142,7 +30142,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-07T21:27:14Z",
-   "last_activity_at": "2026-12-17T21:46:46Z"
+   "last_activity_at": "2026-12-18T00:16:41Z"
   },
   {
    "number": 123771,
@@ -30589,10 +30589,10 @@
    "title": "drivers: watchdog: stm32 wwdg: apply window.min",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124320",
    "author": "AlexFabre",
-   "state": "open",
+   "state": "closed",
    "created_at": "2026-11-02T14:29:01Z",
    "labeled_at": "2026-11-02T14:30:23Z",
-   "closed_at": null,
+   "closed_at": "2026-12-18T00:38:19Z",
    "merged_at": null,
    "areas": [
     "Tests",
@@ -30600,7 +30600,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-02T15:32:21Z",
-   "last_activity_at": "2026-12-10T00:47:46Z"
+   "last_activity_at": "2026-12-18T00:38:19Z"
   },
   {
    "number": 124326,
@@ -35918,8 +35918,8 @@
     "USB"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-17T15:32:04Z"
+   "first_review_at": "2026-12-18T01:33:27Z",
+   "last_activity_at": "2026-12-18T01:33:27Z"
   },
   {
    "number": 129958,
@@ -35954,6 +35954,25 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-17T16:29:05Z"
+  },
+  {
+   "number": 129988,
+   "title": "Introduce zephyr,crypto-hash chosen property",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129988",
+   "author": "keith-zephyr",
+   "state": "open",
+   "created_at": "2026-12-17T23:28:55Z",
+   "labeled_at": "2026-12-17T23:30:37Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Crypto / RNG",
+    "Tests",
+    "Xtensa"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-18T00:16:48Z"
   }
  ]
 }
