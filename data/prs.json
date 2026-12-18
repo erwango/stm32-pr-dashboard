@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T12:43:43Z",
- "watermark": "2026-12-18T11:43:43Z",
+ "generated_at": "2026-12-18T21:58:35Z",
+ "watermark": "2026-12-18T20:58:35Z",
  "prs": [
   {
    "number": 25085,
@@ -22256,7 +22256,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-08-10T05:47:22Z",
-   "last_activity_at": "2026-12-15T09:40:40Z"
+   "last_activity_at": "2026-12-18T15:06:51Z"
   },
   {
    "number": 115583,
@@ -25043,7 +25043,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-09-14T09:48:31Z",
-   "last_activity_at": "2026-12-17T12:21:57Z"
+   "last_activity_at": "2026-12-18T13:16:14Z"
   },
   {
    "number": 118909,
@@ -28838,8 +28838,8 @@
     "Samples"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-09T17:13:48Z"
+   "first_review_at": "2026-12-18T15:09:22Z",
+   "last_activity_at": "2026-12-18T15:09:22Z"
   },
   {
    "number": 121832,
@@ -29203,7 +29203,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-10-26T16:37:37Z",
-   "last_activity_at": "2026-11-20T06:14:02Z"
+   "last_activity_at": "2026-12-18T14:32:55Z"
   },
   {
    "number": 122293,
@@ -30496,25 +30496,25 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-02T14:33:13Z",
-   "last_activity_at": "2026-12-17T09:56:49Z"
+   "last_activity_at": "2026-12-18T16:17:28Z"
   },
   {
    "number": 124170,
    "title": "drivers: serial: stm32: compute USART prescaler for low baudrates",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124170",
    "author": "siliwho",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-10-31T08:13:26Z",
    "labeled_at": "2026-10-31T08:14:58Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-18T18:43:55Z",
+   "merged_at": "2026-12-18T18:43:55Z",
    "areas": [
     "Tests",
     "UART"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-11-02T16:04:41Z",
-   "last_activity_at": "2026-12-16T18:10:44Z"
+   "last_activity_at": "2026-12-18T18:43:55Z"
   },
   {
    "number": 124174,
@@ -30548,7 +30548,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-10T09:03:06Z",
-   "last_activity_at": "2026-11-29T08:22:18Z"
+   "last_activity_at": "2026-12-18T14:30:44Z"
   },
   {
    "number": 124229,
@@ -31298,9 +31298,9 @@
    "areas": [
     "Video"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-07T17:12:11Z",
-   "last_activity_at": "2026-12-17T09:38:21Z"
+   "last_activity_at": "2026-12-18T20:44:03Z"
   },
   {
    "number": 125342,
@@ -32775,7 +32775,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-24T20:44:47Z",
-   "last_activity_at": "2026-12-17T17:07:44Z"
+   "last_activity_at": "2026-12-18T17:35:02Z"
   },
   {
    "number": 126938,
@@ -33784,7 +33784,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-02T17:07:04Z",
-   "last_activity_at": "2026-12-09T10:16:55Z"
+   "last_activity_at": "2026-12-18T13:46:25Z"
   },
   {
    "number": 127817,
@@ -33958,7 +33958,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-02T16:34:17Z",
-   "last_activity_at": "2026-12-18T09:53:44Z"
+   "last_activity_at": "2026-12-18T16:46:26Z"
   },
   {
    "number": 128017,
@@ -34173,9 +34173,9 @@
     "Samples",
     "Tests"
    ],
-   "review_decision": "CHANGES_REQUESTED",
+   "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-03T13:12:07Z",
-   "last_activity_at": "2026-12-18T09:50:45Z"
+   "last_activity_at": "2026-12-18T15:18:02Z"
   },
   {
    "number": 128193,
@@ -34192,7 +34192,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T16:49:50Z",
-   "last_activity_at": "2026-12-18T07:10:13Z"
+   "last_activity_at": "2026-12-18T13:16:43Z"
   },
   {
    "number": 128195,
@@ -34460,18 +34460,18 @@
    "title": "boards: flipper: enable VREFBUF for the ADC",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128487",
    "author": "brgl",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-07T11:12:15Z",
    "labeled_at": "2026-12-07T11:13:40Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-18T18:44:12Z",
+   "merged_at": "2026-12-18T18:44:11Z",
    "areas": [
     "Boards/SoCs",
     "Regulators"
    ],
-   "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-08T08:41:44Z"
+   "review_decision": "APPROVED",
+   "first_review_at": "2026-12-18T15:10:16Z",
+   "last_activity_at": "2026-12-18T18:44:12Z"
   },
   {
    "number": 128502,
@@ -34805,18 +34805,18 @@
    "title": "clock_control: stm32: n6: use set/clr registers for gated clock control",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128661",
    "author": "avolmat-st",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-08T11:31:12Z",
    "labeled_at": "2026-12-08T11:32:37Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-18T15:41:13Z",
+   "merged_at": "2026-12-18T15:41:13Z",
    "areas": [
     "Clock Control",
     "Devicetree Binding"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-08T11:56:48Z",
-   "last_activity_at": "2026-12-18T10:45:04Z"
+   "last_activity_at": "2026-12-18T15:41:13Z"
   },
   {
    "number": 128674,
@@ -35311,7 +35311,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-14T09:25:07Z",
-   "last_activity_at": "2026-12-14T09:25:07Z"
+   "last_activity_at": "2026-12-18T14:25:49Z"
   },
   {
    "number": 129194,
@@ -35419,8 +35419,8 @@
     "GPIO"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-12T17:01:21Z"
+   "first_review_at": "2026-12-18T16:07:49Z",
+   "last_activity_at": "2026-12-18T16:07:49Z"
   },
   {
    "number": 129317,
@@ -35436,8 +35436,8 @@
     "Flash"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-15T20:41:37Z"
+   "first_review_at": "2026-12-18T15:16:51Z",
+   "last_activity_at": "2026-12-18T15:16:52Z"
   },
   {
    "number": 129321,
@@ -35615,7 +35615,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-15T10:12:53Z",
-   "last_activity_at": "2026-12-15T16:02:51Z"
+   "last_activity_at": "2026-12-18T13:54:34Z"
   },
   {
    "number": 129580,
@@ -35693,7 +35693,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-15T18:22:14Z",
-   "last_activity_at": "2026-12-15T18:22:14Z"
+   "last_activity_at": "2026-12-18T16:25:15Z"
   },
   {
    "number": 129643,
@@ -35726,8 +35726,8 @@
     "Flash"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-16T08:45:58Z"
+   "first_review_at": "2026-12-18T15:11:58Z",
+   "last_activity_at": "2026-12-18T15:11:58Z"
   },
   {
    "number": 129732,
@@ -35778,7 +35778,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-16T16:44:35Z"
+   "last_activity_at": "2026-12-18T15:15:07Z"
   },
   {
    "number": 129848,
@@ -35816,7 +35816,7 @@
   },
   {
    "number": 129854,
-   "title": "dts: arm: st: f3: add I2S nodes for STM32F303 and enable I2S3 on stm32f3_disco",
+   "title": "dts: arm: st: f3: add I2S nodes and enable I2S3 on stm32f3_disco",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129854",
    "author": "walidbadar",
    "state": "open",
@@ -35829,7 +35829,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-16T22:17:30Z",
-   "last_activity_at": "2026-12-18T08:39:16Z"
+   "last_activity_at": "2026-12-18T15:59:20Z"
   },
   {
    "number": 129917,
@@ -35849,7 +35849,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-17T17:19:32Z",
-   "last_activity_at": "2026-12-18T10:53:35Z"
+   "last_activity_at": "2026-12-18T16:06:08Z"
   },
   {
    "number": 129918,
@@ -35972,7 +35972,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-18T06:59:51Z",
-   "last_activity_at": "2026-12-18T10:43:11Z"
+   "last_activity_at": "2026-12-18T20:22:31Z"
   },
   {
    "number": 130046,
@@ -35988,8 +35988,113 @@
     "Boards/SoCs"
    ],
    "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-18T14:08:54Z",
+   "last_activity_at": "2026-12-18T14:08:54Z"
+  },
+  {
+   "number": 130072,
+   "title": "STM32H7RS: introduce Backup SRAM support",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130072",
+   "author": "TD-JBL",
+   "state": "open",
+   "created_at": "2026-12-18T12:47:00Z",
+   "labeled_at": "2026-12-18T12:48:52Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Unclassified"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-18T10:54:50Z"
+   "last_activity_at": "2026-12-18T13:09:49Z"
+  },
+  {
+   "number": 130077,
+   "title": "[Backport v4.5-branch] boards: st: stm32n6570_dk: reset before SWD flashing",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130077",
+   "author": "github-actions",
+   "state": "open",
+   "created_at": "2026-12-18T13:19:10Z",
+   "labeled_at": "2026-12-18T20:14:16Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-18T20:14:28Z"
+  },
+  {
+   "number": 130081,
+   "title": "drivers: flash: stm32wbx: clear the error flags after a failure",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130081",
+   "author": "brgl",
+   "state": "open",
+   "created_at": "2026-12-18T13:35:00Z",
+   "labeled_at": "2026-12-18T13:36:43Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Flash"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-18T17:45:53Z",
+   "last_activity_at": "2026-12-18T17:45:53Z"
+  },
+  {
+   "number": 130083,
+   "title": "drivers: bluetooth: hci: ipm_stm32wb: restart CPU2 started earlier",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130083",
+   "author": "brgl",
+   "state": "open",
+   "created_at": "2026-12-18T13:55:34Z",
+   "labeled_at": "2026-12-18T13:56:57Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Bluetooth",
+    "Bluetooth HCI"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-18T13:57:17Z"
+  },
+  {
+   "number": 130116,
+   "title": "dts: bindings: input: stm32 tsc: fix typos and descriptions",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130116",
+   "author": "jonasspinner",
+   "state": "open",
+   "created_at": "2026-12-18T16:59:36Z",
+   "labeled_at": "2026-12-18T17:01:08Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Devicetree",
+    "Devicetree Binding",
+    "Input"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-18T17:08:26Z",
+   "last_activity_at": "2026-12-18T17:08:42Z"
+  },
+  {
+   "number": 130157,
+   "title": "drivers: rtc: remove '&' when assigning init function",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130157",
+   "author": "swapneelbyte",
+   "state": "open",
+   "created_at": "2026-12-18T20:49:24Z",
+   "labeled_at": "2026-12-18T20:50:46Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "RTC"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-18T20:51:53Z"
   }
  ]
 }
