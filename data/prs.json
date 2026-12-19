@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T12:04:36Z",
- "watermark": "2026-12-19T11:04:36Z",
+ "generated_at": "2026-12-19T17:03:11Z",
+ "watermark": "2026-12-19T16:03:11Z",
  "prs": [
   {
    "number": 25085,
@@ -29531,7 +29531,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-10T00:39:00Z",
-   "last_activity_at": "2026-12-19T00:37:30Z"
+   "last_activity_at": "2026-12-19T12:06:42Z"
   },
   {
    "number": 122686,
@@ -35282,17 +35282,17 @@
    "title": "drivers: comparator: stm32: only configure kernel clock when defined",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129145",
    "author": "PaulSchaetzle",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-11T13:48:49Z",
    "labeled_at": "2026-12-11T13:50:27Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-19T14:52:55Z",
+   "merged_at": "2026-12-19T14:52:55Z",
    "areas": [
     "Comparator"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-14T09:30:57Z",
-   "last_activity_at": "2026-12-19T12:00:37Z"
+   "last_activity_at": "2026-12-19T14:52:55Z"
   },
   {
    "number": 129172,
@@ -35717,17 +35717,17 @@
    "title": "drivers: flash: stm32: xspi: Perform cache management when relocated",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129731",
    "author": "juickar",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-16T07:55:50Z",
    "labeled_at": "2026-12-16T07:57:25Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-19T14:53:30Z",
+   "merged_at": "2026-12-19T14:53:30Z",
    "areas": [
     "Flash"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-18T15:11:58Z",
-   "last_activity_at": "2026-12-19T10:01:20Z"
+   "last_activity_at": "2026-12-19T14:53:31Z"
   },
   {
    "number": 129732,
@@ -36095,6 +36095,23 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-18T20:51:53Z"
+  },
+  {
+   "number": 130198,
+   "title": "drivers: flash: flash_stm32wba_fm.c: fix deadlock on mutex release",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130198",
+   "author": "galaxyeden",
+   "state": "open",
+   "created_at": "2026-12-19T15:06:27Z",
+   "labeled_at": "2026-12-19T15:09:47Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Flash"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-19T15:49:40Z"
   }
  ]
 }
