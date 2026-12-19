@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T17:03:11Z",
- "watermark": "2026-12-19T16:03:11Z",
+ "generated_at": "2026-12-19T21:16:37Z",
+ "watermark": "2026-12-19T20:16:37Z",
  "prs": [
   {
    "number": 25085,
@@ -31290,17 +31290,17 @@
    "title": "[Backport v4.5-branch] drivers: video: correct dcmipp & imx335 link_frequency handling",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/125337",
    "author": "github-actions",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-11-10T13:13:38Z",
    "labeled_at": "2026-11-11T08:36:18Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-19T17:53:24Z",
+   "merged_at": "2026-12-19T17:53:24Z",
    "areas": [
     "Video"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-07T17:12:11Z",
-   "last_activity_at": "2026-12-18T20:44:03Z"
+   "last_activity_at": "2026-12-19T17:53:26Z"
   },
   {
    "number": 125342,
@@ -32775,7 +32775,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-24T20:44:47Z",
-   "last_activity_at": "2026-12-18T23:27:49Z"
+   "last_activity_at": "2026-12-19T18:11:46Z"
   },
   {
    "number": 126938,
@@ -35972,7 +35972,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-18T06:59:51Z",
-   "last_activity_at": "2026-12-18T23:55:55Z"
+   "last_activity_at": "2026-12-19T18:43:09Z"
   },
   {
    "number": 130046,
@@ -36093,8 +36093,8 @@
     "RTC"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-18T20:51:53Z"
+   "first_review_at": "2026-12-19T17:57:51Z",
+   "last_activity_at": "2026-12-19T19:13:44Z"
   },
   {
    "number": 130198,
