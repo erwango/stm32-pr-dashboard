@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T21:36:07Z",
- "watermark": "2026-12-20T20:36:07Z",
+ "generated_at": "2026-12-21T05:39:12Z",
+ "watermark": "2026-12-21T04:39:12Z",
  "prs": [
   {
    "number": 25085,
@@ -31610,7 +31610,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-11-16T17:19:45Z",
-   "last_activity_at": "2026-11-20T14:46:17Z"
+   "last_activity_at": "2026-12-21T00:44:43Z"
   },
   {
    "number": 125812,
@@ -32152,7 +32152,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-18T08:14:30Z",
-   "last_activity_at": "2026-11-20T16:41:50Z"
+   "last_activity_at": "2026-12-21T00:44:14Z"
   },
   {
    "number": 126263,
@@ -34453,7 +34453,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T08:22:19Z",
-   "last_activity_at": "2026-12-20T17:42:17Z"
+   "last_activity_at": "2026-12-21T04:13:22Z"
   },
   {
    "number": 128455,
@@ -36111,7 +36111,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-19T17:57:51Z",
-   "last_activity_at": "2026-12-20T12:07:22Z"
+   "last_activity_at": "2026-12-21T02:11:42Z"
   },
   {
    "number": 130198,
@@ -36145,7 +36145,25 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-20T09:00:14Z",
-   "last_activity_at": "2026-12-20T09:00:15Z"
+   "last_activity_at": "2026-12-21T05:09:12Z"
+  },
+  {
+   "number": 130254,
+   "title": "tests: drivers: i2c: i2c_target_api: add nucleo_l552ze_q",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130254",
+   "author": "oyasan2-ba2",
+   "state": "open",
+   "created_at": "2026-12-20T21:49:08Z",
+   "labeled_at": "2026-12-20T21:50:39Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "I2C",
+    "Tests"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-20T21:50:56Z"
   }
  ]
 }
