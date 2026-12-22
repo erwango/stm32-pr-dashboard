@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T13:59:17Z",
- "watermark": "2026-12-22T12:59:17Z",
+ "generated_at": "2026-12-22T23:05:40Z",
+ "watermark": "2026-12-22T22:05:40Z",
  "prs": [
   {
    "number": 25085,
@@ -27072,7 +27072,7 @@
   },
   {
    "number": 120731,
-   "title": "video: frmival: transition stepwise frame intervals to nanoseconds",
+   "title": "video: frmival: transition stepwise frame intervals to microseconds",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/120731",
    "author": "nomkar24",
    "state": "open",
@@ -27088,7 +27088,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-09-30T18:51:10Z",
-   "last_activity_at": "2026-12-22T11:18:45Z"
+   "last_activity_at": "2026-12-22T20:08:22Z"
   },
   {
    "number": 120738,
@@ -29434,20 +29434,20 @@
    "title": "drivers: adc: stm32: add STM32MP13 support",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/122477",
    "author": "GPLSTM",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-10-16T14:29:54Z",
    "labeled_at": "2026-10-16T14:31:24Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-22T21:30:16Z",
+   "merged_at": "2026-12-22T21:30:16Z",
    "areas": [
     "ADC",
     "Clock Control",
     "Devicetree Binding",
     "Samples"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-10-19T09:30:53Z",
-   "last_activity_at": "2026-12-22T10:36:31Z"
+   "last_activity_at": "2026-12-22T21:30:16Z"
   },
   {
    "number": 122491,
@@ -31409,7 +31409,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-11T00:48:41Z",
-   "last_activity_at": "2026-12-21T14:50:12Z"
+   "last_activity_at": "2026-12-22T17:14:15Z"
   },
   {
    "number": 125388,
@@ -32483,7 +32483,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T10:32:01Z",
-   "last_activity_at": "2026-12-22T11:43:39Z"
+   "last_activity_at": "2026-12-22T15:16:51Z"
   },
   {
    "number": 126578,
@@ -34749,7 +34749,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-15T08:05:44Z",
-   "last_activity_at": "2026-12-22T13:37:09Z"
+   "last_activity_at": "2026-12-22T15:18:45Z"
   },
   {
    "number": 128615,
@@ -34889,7 +34889,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-08T14:35:47Z",
-   "last_activity_at": "2026-12-22T09:26:34Z"
+   "last_activity_at": "2026-12-22T14:02:35Z"
   },
   {
    "number": 128684,
@@ -35087,8 +35087,8 @@
     "Ethernet"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-17T12:26:15Z"
+   "first_review_at": "2026-12-22T14:56:55Z",
+   "last_activity_at": "2026-12-22T14:56:56Z"
   },
   {
    "number": 128822,
@@ -35407,25 +35407,25 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-12T06:15:46Z"
+   "last_activity_at": "2026-12-22T19:00:22Z"
   },
   {
    "number": 129253,
    "title": "drivers: mipi_dsi: dsi_stm32: add vact-largest-packet-size",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129253",
    "author": "DenDanne",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-12T14:51:27Z",
    "labeled_at": "2026-12-12T14:53:11Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-22T17:30:41Z",
+   "merged_at": "2026-12-22T17:30:40Z",
    "areas": [
     "Devicetree Binding",
     "MIPI-DSI"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-16T14:48:48Z",
-   "last_activity_at": "2026-12-21T12:31:49Z"
+   "last_activity_at": "2026-12-22T17:31:12Z"
   },
   {
    "number": 129295,
@@ -35851,7 +35851,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-16T22:17:30Z",
-   "last_activity_at": "2026-12-19T10:05:41Z"
+   "last_activity_at": "2026-12-22T15:07:21Z"
   },
   {
    "number": 129917,
@@ -35941,7 +35941,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-18T01:33:27Z",
-   "last_activity_at": "2026-12-18T08:02:44Z"
+   "last_activity_at": "2026-12-22T17:50:54Z"
   },
   {
    "number": 129958,
@@ -36001,17 +36001,17 @@
    "title": "boards: st: steval_stwinbx1: Fix BLE",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130046",
    "author": "HoZHel",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-18T10:28:27Z",
    "labeled_at": "2026-12-18T10:52:09Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-22T17:31:25Z",
+   "merged_at": "2026-12-22T17:31:25Z",
    "areas": [
     "Boards/SoCs"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-18T14:08:54Z",
-   "last_activity_at": "2026-12-19T08:14:30Z"
+   "last_activity_at": "2026-12-22T17:31:25Z"
   },
   {
    "number": 130072,
@@ -36258,7 +36258,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-21T21:15:15Z",
-   "last_activity_at": "2026-12-22T12:30:36Z"
+   "last_activity_at": "2026-12-22T14:56:54Z"
   },
   {
    "number": 130450,
@@ -36307,9 +36307,9 @@
    "areas": [
     "Disk Access"
    ],
-   "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-22T13:00:52Z"
+   "review_decision": "APPROVED",
+   "first_review_at": "2026-12-22T14:00:04Z",
+   "last_activity_at": "2026-12-22T18:07:21Z"
   },
   {
    "number": 130470,
@@ -36329,6 +36329,58 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-22T13:56:48Z"
+  },
+  {
+   "number": 130517,
+   "title": "[Backport v4.5-branch] drivers: usb: udc: stm32: set XCVRDLY for ULPI PHYs",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130517",
+   "author": "github-actions",
+   "state": "open",
+   "created_at": "2026-12-22T13:39:05Z",
+   "labeled_at": "2026-12-22T18:56:04Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "USB"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-22T18:54:47Z",
+   "last_activity_at": "2026-12-22T18:56:27Z"
+  },
+  {
+   "number": 130545,
+   "title": "[Backport v4.5-branch] boards: st: steval_stwinbx1: Fix BLE",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130545",
+   "author": "github-actions",
+   "state": "open",
+   "created_at": "2026-12-22T17:32:25Z",
+   "labeled_at": "2026-12-22T18:57:54Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-22T18:58:07Z"
+  },
+  {
+   "number": 130571,
+   "title": "drivers: [i2c/i2s]: Remove \"&\" in device init/deinit",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130571",
+   "author": "onaffaa",
+   "state": "open",
+   "created_at": "2026-12-22T20:50:05Z",
+   "labeled_at": "2026-12-22T20:51:59Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "I2C",
+    "I2S"
+   ],
+   "review_decision": "APPROVED",
+   "first_review_at": "2026-12-22T21:01:10Z",
+   "last_activity_at": "2026-12-22T21:31:55Z"
   }
  ]
 }
