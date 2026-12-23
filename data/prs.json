@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T23:05:40Z",
- "watermark": "2026-12-22T22:05:40Z",
+ "generated_at": "2026-12-23T05:59:12Z",
+ "watermark": "2026-12-23T04:59:12Z",
  "prs": [
   {
    "number": 25085,
@@ -28512,7 +28512,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-02T08:06:11Z",
-   "last_activity_at": "2026-11-22T14:21:45Z"
+   "last_activity_at": "2026-12-23T00:40:13Z"
   },
   {
    "number": 121590,
@@ -29480,7 +29480,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-11-22T23:48:03Z"
+   "last_activity_at": "2026-12-23T00:39:51Z"
   },
   {
    "number": 122555,
@@ -31610,9 +31610,9 @@
     "Tests",
     "UART"
    ],
-   "review_decision": "APPROVED",
+   "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-16T17:19:45Z",
-   "last_activity_at": "2026-12-21T00:44:43Z"
+   "last_activity_at": "2026-12-23T00:38:32Z"
   },
   {
    "number": 125812,
@@ -36206,7 +36206,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-21T08:06:34Z",
-   "last_activity_at": "2026-12-21T20:15:19Z"
+   "last_activity_at": "2026-12-22T23:19:32Z"
   },
   {
    "number": 130307,
@@ -36380,7 +36380,24 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-22T21:01:10Z",
-   "last_activity_at": "2026-12-22T21:31:55Z"
+   "last_activity_at": "2026-12-23T03:01:36Z"
+  },
+  {
+   "number": 130596,
+   "title": "drivers: sdhc: remove '&' when assigning init function",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130596",
+   "author": "ndrs-pst",
+   "state": "open",
+   "created_at": "2026-12-23T03:44:45Z",
+   "labeled_at": "2026-12-23T03:46:11Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Disk Access"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-23T03:47:19Z"
   }
  ]
 }
