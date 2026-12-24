@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T13:51:50Z",
- "watermark": "2026-12-24T12:51:50Z",
+ "generated_at": "2026-12-24T22:53:26Z",
+ "watermark": "2026-12-24T21:53:26Z",
  "prs": [
   {
    "number": 25085,
@@ -17445,7 +17445,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-06-19T06:32:09Z",
-   "last_activity_at": "2026-12-23T16:25:52Z"
+   "last_activity_at": "2026-12-24T14:18:51Z"
   },
   {
    "number": 110582,
@@ -36262,7 +36262,7 @@
   },
   {
    "number": 130450,
-   "title": "drivers: mipi_dsi remove '&' when assigning init function",
+   "title": "drivers: mipi_dsi: remove '&' when assigning init function",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130450",
    "author": "StaryAnoda",
    "state": "open",
@@ -36275,7 +36275,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-22T07:25:36Z",
-   "last_activity_at": "2026-12-24T11:54:38Z"
+   "last_activity_at": "2026-12-24T20:12:27Z"
   },
   {
    "number": 130459,
@@ -36380,7 +36380,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-22T21:01:10Z",
-   "last_activity_at": "2026-12-24T11:55:04Z"
+   "last_activity_at": "2026-12-24T22:25:59Z"
   },
   {
    "number": 130596,
