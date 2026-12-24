@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T22:55:20Z",
- "watermark": "2026-12-23T21:55:20Z",
+ "generated_at": "2026-12-24T06:01:51Z",
+ "watermark": "2026-12-24T05:01:51Z",
  "prs": [
   {
    "number": 25085,
@@ -29480,7 +29480,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-23T00:39:51Z"
+   "last_activity_at": "2026-12-24T01:53:25Z"
   },
   {
    "number": 122555,
@@ -29672,7 +29672,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-10-20T13:20:05Z",
-   "last_activity_at": "2026-11-23T04:46:38Z"
+   "last_activity_at": "2026-12-24T03:52:05Z"
   },
   {
    "number": 122834,
@@ -31113,7 +31113,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-07T06:45:31Z",
-   "last_activity_at": "2026-12-22T13:43:34Z"
+   "last_activity_at": "2026-12-24T04:32:25Z"
   },
   {
    "number": 124999,
@@ -36397,7 +36397,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-23T09:27:45Z",
-   "last_activity_at": "2026-12-23T15:51:35Z"
+   "last_activity_at": "2026-12-24T01:46:34Z"
   },
   {
    "number": 130603,
@@ -36434,6 +36434,23 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-23T17:10:45Z"
+  },
+  {
+   "number": 130706,
+   "title": "drivers: i3c: stm32: fix direct CCC lifecycle and target tx handling",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130706",
+   "author": "Gingkoleaves",
+   "state": "open",
+   "created_at": "2026-12-24T00:22:26Z",
+   "labeled_at": "2026-12-24T00:24:02Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "I3C"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-24T00:22:37Z",
+   "last_activity_at": "2026-12-24T00:24:19Z"
   }
  ]
 }
