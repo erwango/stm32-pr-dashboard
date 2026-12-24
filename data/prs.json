@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T06:01:51Z",
- "watermark": "2026-12-24T05:01:51Z",
+ "generated_at": "2026-12-24T13:51:50Z",
+ "watermark": "2026-12-24T12:51:50Z",
  "prs": [
   {
    "number": 25085,
@@ -31113,7 +31113,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-07T06:45:31Z",
-   "last_activity_at": "2026-12-24T04:32:25Z"
+   "last_activity_at": "2026-12-24T07:02:35Z"
   },
   {
    "number": 124999,
@@ -34266,7 +34266,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-07T08:22:01Z",
-   "last_activity_at": "2026-12-21T10:51:08Z"
+   "last_activity_at": "2026-12-24T12:03:14Z"
   },
   {
    "number": 128279,
@@ -34583,7 +34583,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-07T15:38:02Z",
-   "last_activity_at": "2026-12-15T08:22:04Z"
+   "last_activity_at": "2026-12-24T13:16:13Z"
   },
   {
    "number": 128520,
@@ -35331,9 +35331,9 @@
     "Crypto / RNG",
     "Tests"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-14T09:25:07Z",
-   "last_activity_at": "2026-12-23T10:16:51Z"
+   "last_activity_at": "2026-12-24T06:08:04Z"
   },
   {
    "number": 129194,
@@ -35476,7 +35476,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-15T14:33:46Z"
+   "last_activity_at": "2026-12-24T09:28:49Z"
   },
   {
    "number": 129324,
@@ -35783,7 +35783,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-16T18:40:48Z",
-   "last_activity_at": "2026-12-21T10:00:05Z"
+   "last_activity_at": "2026-12-24T12:01:13Z"
   },
   {
    "number": 129803,
@@ -36116,7 +36116,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-19T17:57:51Z",
-   "last_activity_at": "2026-12-21T09:59:19Z"
+   "last_activity_at": "2026-12-24T12:03:36Z"
   },
   {
    "number": 130198,
@@ -36206,7 +36206,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-21T08:06:34Z",
-   "last_activity_at": "2026-12-22T23:19:32Z"
+   "last_activity_at": "2026-12-24T11:53:46Z"
   },
   {
    "number": 130307,
@@ -36248,17 +36248,17 @@
    "title": "drivers: video: remove '&' when assigning init function",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130378",
    "author": "StaryAnoda",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-21T20:23:08Z",
    "labeled_at": "2026-12-21T20:44:56Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-24T12:27:34Z",
+   "merged_at": "2026-12-24T12:27:34Z",
    "areas": [
     "Video"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-21T21:15:15Z",
-   "last_activity_at": "2026-12-22T14:56:54Z"
+   "last_activity_at": "2026-12-24T12:27:34Z"
   },
   {
    "number": 130450,
@@ -36275,7 +36275,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-22T07:25:36Z",
-   "last_activity_at": "2026-12-22T12:29:58Z"
+   "last_activity_at": "2026-12-24T11:54:38Z"
   },
   {
    "number": 130459,
@@ -36299,17 +36299,17 @@
    "title": "drivers: sdhc: stm32: support missing stm32l4 definitions",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130462",
    "author": "ExaltZephyr",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-22T08:38:21Z",
    "labeled_at": "2026-12-22T12:41:51Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-24T12:28:48Z",
+   "merged_at": "2026-12-24T12:28:48Z",
    "areas": [
     "Disk Access"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-22T14:00:04Z",
-   "last_activity_at": "2026-12-22T18:07:21Z"
+   "last_activity_at": "2026-12-24T12:28:48Z"
   },
   {
    "number": 130470,
@@ -36380,7 +36380,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-22T21:01:10Z",
-   "last_activity_at": "2026-12-23T09:23:48Z"
+   "last_activity_at": "2026-12-24T11:55:04Z"
   },
   {
    "number": 130596,
@@ -36397,7 +36397,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-23T09:27:45Z",
-   "last_activity_at": "2026-12-24T01:46:34Z"
+   "last_activity_at": "2026-12-24T11:51:50Z"
   },
   {
    "number": 130603,
@@ -36416,7 +36416,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-23T09:27:02Z",
-   "last_activity_at": "2026-12-23T15:52:09Z"
+   "last_activity_at": "2026-12-24T11:55:43Z"
   },
   {
    "number": 130659,
@@ -36451,6 +36451,23 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-24T00:22:37Z",
    "last_activity_at": "2026-12-24T00:24:19Z"
+  },
+  {
+   "number": 130757,
+   "title": "drivers: i2c: stm32: fix custom devicetree speeds on I2C v2",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130757",
+   "author": "uwaagbai1",
+   "state": "open",
+   "created_at": "2026-12-24T13:18:03Z",
+   "labeled_at": "2026-12-24T13:19:38Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "I2C"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-24T13:19:55Z"
   }
  ]
 }
