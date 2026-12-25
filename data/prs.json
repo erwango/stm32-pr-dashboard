@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25T05:58:35Z",
- "watermark": "2026-12-25T04:58:35Z",
+ "generated_at": "2026-12-25T13:45:31Z",
+ "watermark": "2026-12-25T12:45:31Z",
  "prs": [
   {
    "number": 25085,
@@ -36116,7 +36116,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-19T17:57:51Z",
-   "last_activity_at": "2026-12-24T12:03:36Z"
+   "last_activity_at": "2026-12-25T07:12:55Z"
   },
   {
    "number": 130198,
@@ -36387,28 +36387,28 @@
    "title": "drivers: sdhc: remove '&' when assigning init function",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130596",
    "author": "ndrs-pst",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-23T03:44:45Z",
    "labeled_at": "2026-12-23T03:46:11Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-25T12:29:33Z",
+   "merged_at": "2026-12-25T12:29:33Z",
    "areas": [
     "Disk Access"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-23T09:27:45Z",
-   "last_activity_at": "2026-12-24T11:51:50Z"
+   "last_activity_at": "2026-12-25T12:29:33Z"
   },
   {
    "number": 130603,
    "title": "drivers: disk, entropy, mipi_dbi: make the driver config structs const",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130603",
    "author": "ndrs-pst",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-23T06:28:44Z",
    "labeled_at": "2026-12-23T06:30:27Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-25T12:29:39Z",
+   "merged_at": "2026-12-25T12:29:39Z",
    "areas": [
     "Crypto / RNG",
     "Disk Access",
@@ -36416,7 +36416,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-23T09:27:02Z",
-   "last_activity_at": "2026-12-24T11:55:43Z"
+   "last_activity_at": "2026-12-25T12:29:39Z"
   },
   {
    "number": 130659,
@@ -36434,6 +36434,23 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-23T17:10:45Z"
+  },
+  {
+   "number": 130668,
+   "title": "[Backport v4.5-branch] drivers: i2c: stm32: report a NACK of the RTIO v2 driver",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130668",
+   "author": "github-actions",
+   "state": "open",
+   "created_at": "2026-12-23T18:15:27Z",
+   "labeled_at": "2026-12-25T12:43:16Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "I2C"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-25T12:43:32Z"
   },
   {
    "number": 130706,
@@ -36468,6 +36485,49 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-24T13:19:55Z"
+  },
+  {
+   "number": 130873,
+   "title": "drivers: mspi: Add per-device chip enable selection and timing",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130873",
+   "author": "swift-tk",
+   "state": "open",
+   "created_at": "2026-12-25T10:50:06Z",
+   "labeled_at": "2026-12-25T10:54:49Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "API",
+    "Boards/SoCs",
+    "Devicetree",
+    "Devicetree Binding",
+    "Flash",
+    "MEMC",
+    "MSPI",
+    "Samples",
+    "Shields",
+    "Tests"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-25T10:56:27Z"
+  },
+  {
+   "number": 130877,
+   "title": "drivers: mspi: remove '&' when assigning init function",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130877",
+   "author": "StaryAnoda",
+   "state": "open",
+   "created_at": "2026-12-25T11:04:33Z",
+   "labeled_at": "2026-12-25T12:21:29Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "MSPI"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-25T12:21:43Z"
   }
  ]
 }
