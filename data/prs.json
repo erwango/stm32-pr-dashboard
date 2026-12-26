@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T05:51:45Z",
- "watermark": "2026-12-26T04:51:45Z",
+ "generated_at": "2026-12-26T13:00:23Z",
+ "watermark": "2026-12-26T12:00:23Z",
  "prs": [
   {
    "number": 25085,
@@ -36548,7 +36548,7 @@
   },
   {
    "number": 130906,
-   "title": "drivers: display: common ST77xx core and shared binding",
+   "title": "drivers: display: st77xx: merge the ST7735R, ST7789V and ST7796S drivers",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130906",
    "author": "walidbadar",
    "state": "open",
@@ -36564,7 +36564,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-25T17:49:56Z",
-   "last_activity_at": "2026-12-25T21:21:10Z"
+   "last_activity_at": "2026-12-26T13:00:27Z"
   },
   {
    "number": 130924,
@@ -36582,6 +36582,23 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-25T21:35:35Z"
+  },
+  {
+   "number": 130943,
+   "title": "drivers: flash: stm32_qspi: handle unsupported QER value",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130943",
+   "author": "Rohi0150",
+   "state": "open",
+   "created_at": "2026-12-26T08:29:03Z",
+   "labeled_at": "2026-12-26T08:30:38Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Flash"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-26T08:30:55Z"
   }
  ]
 }
