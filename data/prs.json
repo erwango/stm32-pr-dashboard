@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T21:48:38Z",
- "watermark": "2026-12-26T20:48:38Z",
+ "generated_at": "2026-12-27T05:43:31Z",
+ "watermark": "2026-12-27T04:43:31Z",
  "prs": [
   {
    "number": 25085,
@@ -25592,10 +25592,10 @@
    "title": "stm32 pulsio driver using timer and DMA ",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/119508",
    "author": "unsanded",
-   "state": "open",
+   "state": "closed",
    "created_at": "2026-09-17T16:23:32Z",
    "labeled_at": "2026-09-17T16:25:05Z",
-   "closed_at": null,
+   "closed_at": "2026-12-27T00:41:51Z",
    "merged_at": null,
    "areas": [
     "Boards/SoCs",
@@ -25606,7 +25606,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-09-18T13:03:20Z",
-   "last_activity_at": "2026-12-13T00:53:40Z"
+   "last_activity_at": "2026-12-27T00:41:51Z"
   },
   {
    "number": 119516,
