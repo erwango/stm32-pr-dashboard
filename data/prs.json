@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T05:43:31Z",
- "watermark": "2026-12-27T04:43:31Z",
+ "generated_at": "2026-12-27T13:15:00Z",
+ "watermark": "2026-12-27T12:15:00Z",
  "prs": [
   {
    "number": 25085,
@@ -36564,7 +36564,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-25T17:49:56Z",
-   "last_activity_at": "2026-12-26T20:34:45Z"
+   "last_activity_at": "2026-12-27T10:32:17Z"
   },
   {
    "number": 130924,
@@ -36599,6 +36599,42 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-26T08:30:55Z"
+  },
+  {
+   "number": 130999,
+   "title": "drivers: pwm: stm32: fix PWM1 output at zero and full duty",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130999",
+   "author": "enesdaggg",
+   "state": "open",
+   "created_at": "2026-12-27T11:04:33Z",
+   "labeled_at": "2026-12-27T11:06:12Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "PWM",
+    "Tests"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-27T11:06:30Z"
+  },
+  {
+   "number": 131007,
+   "title": "drivers: ethernet: add a common multicast filter request",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131007",
+   "author": "walidbadar",
+   "state": "open",
+   "created_at": "2026-12-27T12:00:56Z",
+   "labeled_at": "2026-12-27T12:02:26Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Ethernet",
+    "Precision Timing"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-27T12:02:57Z"
   }
  ]
 }
