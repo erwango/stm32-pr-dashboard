@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T22:15:34Z",
- "watermark": "2026-12-27T21:15:34Z",
+ "generated_at": "2026-12-28T06:29:38Z",
+ "watermark": "2026-12-28T05:29:38Z",
  "prs": [
   {
    "number": 25085,
@@ -24803,7 +24803,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-09-10T10:35:30Z",
-   "last_activity_at": "2026-11-18T12:50:52Z"
+   "last_activity_at": "2026-12-28T00:43:12Z"
   },
   {
    "number": 118683,
@@ -26277,7 +26277,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-09-23T15:26:33Z",
-   "last_activity_at": "2026-11-27T14:59:09Z"
+   "last_activity_at": "2026-12-28T00:42:56Z"
   },
   {
    "number": 120105,
@@ -31560,7 +31560,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-13T15:26:28Z",
-   "last_activity_at": "2026-12-21T08:48:28Z"
+   "last_activity_at": "2026-12-28T03:45:10Z"
   },
   {
    "number": 125766,
@@ -36453,8 +36453,25 @@
    "last_activity_at": "2026-12-25T12:43:32Z"
   },
   {
+   "number": 130705,
+   "title": "drivers: video: stm32_jpeg: fix stream lifecycle and callback sync",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130705",
+   "author": "Gingkoleaves",
+   "state": "open",
+   "created_at": "2026-12-24T00:22:13Z",
+   "labeled_at": "2026-12-28T03:20:22Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Video"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-24T00:22:20Z",
+   "last_activity_at": "2026-12-28T03:20:41Z"
+  },
+  {
    "number": 130706,
-   "title": "drivers: i3c: stm32: fix direct CCC lifecycle and target tx handling",
+   "title": "drivers: i3c: stm32: fix target lifecycle and direct CCC handling",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130706",
    "author": "Gingkoleaves",
    "state": "open",
@@ -36467,7 +36484,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-24T00:22:37Z",
-   "last_activity_at": "2026-12-25T00:04:54Z"
+   "last_activity_at": "2026-12-28T03:20:09Z"
   },
   {
    "number": 130757,
@@ -36510,7 +36527,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-25T10:56:27Z"
+   "last_activity_at": "2026-12-28T03:51:54Z"
   },
   {
    "number": 130877,
@@ -36635,6 +36652,23 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-27T12:02:57Z"
+  },
+  {
+   "number": 131043,
+   "title": "drivers: memc: make the STM32 OSPI PSRAM configuration const",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131043",
+   "author": "NortonLi0202",
+   "state": "open",
+   "created_at": "2026-12-28T05:37:05Z",
+   "labeled_at": "2026-12-28T05:38:38Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "MEMC"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-28T05:39:50Z"
   }
  ]
 }
