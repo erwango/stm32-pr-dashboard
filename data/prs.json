@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-28T22:26:59Z",
- "watermark": "2026-12-28T21:26:59Z",
+ "generated_at": "2026-12-29T07:04:52Z",
+ "watermark": "2026-12-29T06:04:52Z",
  "prs": [
   {
    "number": 25085,
@@ -28179,7 +28179,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-10-06T07:01:34Z",
-   "last_activity_at": "2026-12-07T13:05:19Z"
+   "last_activity_at": "2026-12-29T01:25:25Z"
   },
   {
    "number": 121334,
@@ -28203,17 +28203,17 @@
    "title": "dts: arm: st: n6: Add LPTIM1",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121335",
    "author": "tobiwan88",
-   "state": "open",
+   "state": "closed",
    "created_at": "2026-10-05T12:48:11Z",
    "labeled_at": "2026-10-05T12:49:53Z",
-   "closed_at": null,
+   "closed_at": "2026-12-29T01:00:14Z",
    "merged_at": null,
    "areas": [
     "Unclassified"
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-10-09T08:43:40Z",
-   "last_activity_at": "2026-12-09T07:46:58Z"
+   "last_activity_at": "2026-12-29T01:00:14Z"
   },
   {
    "number": 121337,
@@ -32144,17 +32144,17 @@
    "title": "drivers: crypto: stm32: Reject invalid buffer sizes and support more than 64kB data",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126235",
    "author": "etienne-lms",
-   "state": "open",
+   "state": "closed",
    "created_at": "2026-11-18T07:04:46Z",
    "labeled_at": "2026-11-18T07:07:14Z",
-   "closed_at": null,
+   "closed_at": "2026-12-29T00:47:33Z",
    "merged_at": null,
    "areas": [
     "Crypto / RNG"
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-18T08:14:30Z",
-   "last_activity_at": "2026-12-21T00:44:14Z"
+   "last_activity_at": "2026-12-29T00:47:33Z"
   },
   {
    "number": 126263,
@@ -32226,7 +32226,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-11-25T20:31:47Z",
-   "last_activity_at": "2026-12-28T14:41:48Z"
+   "last_activity_at": "2026-12-29T00:47:21Z"
   },
   {
    "number": 126379,
@@ -36581,7 +36581,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-25T17:49:56Z",
-   "last_activity_at": "2026-12-28T22:13:51Z"
+   "last_activity_at": "2026-12-28T23:33:03Z"
   },
   {
    "number": 130924,
