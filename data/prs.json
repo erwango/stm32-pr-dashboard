@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T07:04:52Z",
- "watermark": "2026-12-29T06:04:52Z",
+ "generated_at": "2026-12-29T19:56:57Z",
+ "watermark": "2026-12-29T18:56:57Z",
  "prs": [
   {
    "number": 25085,
@@ -30159,9 +30159,9 @@
     "Tests",
     "Video"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-12-07T21:27:14Z",
-   "last_activity_at": "2026-12-21T13:01:02Z"
+   "last_activity_at": "2026-12-29T13:54:38Z"
   },
   {
    "number": 123771,
@@ -34395,9 +34395,9 @@
     "UART",
     "Video"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-07T10:10:33Z",
-   "last_activity_at": "2026-12-16T19:34:39Z"
+   "last_activity_at": "2026-12-29T14:16:37Z"
   },
   {
    "number": 128407,
@@ -36206,7 +36206,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-21T08:06:34Z",
-   "last_activity_at": "2026-12-25T05:26:48Z"
+   "last_activity_at": "2026-12-29T10:59:06Z"
   },
   {
    "number": 130307,
@@ -36327,8 +36327,8 @@
     "USB-C"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-22T13:56:48Z"
+   "first_review_at": "2026-12-29T13:49:59Z",
+   "last_activity_at": "2026-12-29T13:49:59Z"
   },
   {
    "number": 130517,
@@ -36559,9 +36559,9 @@
    "areas": [
     "MEMC"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-26T05:08:24Z",
-   "last_activity_at": "2026-12-26T05:08:24Z"
+   "last_activity_at": "2026-12-29T10:39:50Z"
   },
   {
    "number": 130906,
@@ -36579,9 +36579,9 @@
     "Display",
     "Shields"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-25T17:49:56Z",
-   "last_activity_at": "2026-12-28T23:33:03Z"
+   "last_activity_at": "2026-12-29T18:08:13Z"
   },
   {
    "number": 130924,
@@ -36684,8 +36684,8 @@
     "SMBus"
    ],
    "review_decision": "REVIEW_REQUIRED",
-   "first_review_at": null,
-   "last_activity_at": "2026-12-28T06:51:03Z"
+   "first_review_at": "2026-12-29T16:42:00Z",
+   "last_activity_at": "2026-12-29T16:42:00Z"
   },
   {
    "number": 131079,
@@ -36704,6 +36704,63 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-28T14:04:19Z"
+  },
+  {
+   "number": 131156,
+   "title": "Bluetooth: Host: Reserve short buffers for completed packet reports",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131156",
+   "author": "LingaoM",
+   "state": "open",
+   "created_at": "2026-12-29T08:12:18Z",
+   "labeled_at": "2026-12-29T08:14:03Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Bluetooth",
+    "Bluetooth Classic",
+    "Bluetooth Controller",
+    "Bluetooth HCI",
+    "Bluetooth Host",
+    "Samples",
+    "Tests"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-29T09:51:44Z",
+   "last_activity_at": "2026-12-29T10:29:34Z"
+  },
+  {
+   "number": 131162,
+   "title": "manifest: hal_stm32: pull in the verbatim Apache-2.0 text",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131162",
+   "author": "kartben",
+   "state": "open",
+   "created_at": "2026-12-29T08:48:48Z",
+   "labeled_at": "2026-12-29T09:12:58Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Unclassified"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-29T09:13:14Z"
+  },
+  {
+   "number": 131197,
+   "title": "drivers: usb_c: ucpd_stm32: fix MCU freeze after a Hard Reset",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131197",
+   "author": "milanriha",
+   "state": "open",
+   "created_at": "2026-12-29T13:02:40Z",
+   "labeled_at": "2026-12-29T13:04:19Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "USB-C"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-29T13:06:36Z"
   }
  ]
 }
