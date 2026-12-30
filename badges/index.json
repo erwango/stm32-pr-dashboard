@@ -93,6 +93,7 @@
   "Open AMP": "open-amp",
   "OpenThread": "openthread",
   "PCI": "pci",
+  "POSIX": "posix",
   "PTP": "ptp",
   "PWM": "pwm",
   "Pinctrl": "pinctrl",

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T06:23:56Z",
- "watermark": "2026-12-30T05:23:56Z",
+ "generated_at": "2026-12-30T19:30:20Z",
+ "watermark": "2026-12-30T18:30:20Z",
  "prs": [
   {
    "number": 25085,
@@ -24852,7 +24852,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-08T16:34:13Z"
+   "last_activity_at": "2026-12-30T14:59:52Z"
   },
   {
    "number": 118736,
@@ -27273,7 +27273,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-09-30T14:46:17Z",
-   "last_activity_at": "2026-12-06T15:08:43Z"
+   "last_activity_at": "2026-12-30T14:54:00Z"
   },
   {
    "number": 120828,
@@ -28512,7 +28512,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-02T08:06:11Z",
-   "last_activity_at": "2026-12-23T00:40:13Z"
+   "last_activity_at": "2026-12-30T10:31:15Z"
   },
   {
    "number": 121590,
@@ -30424,7 +30424,7 @@
    ],
    "review_decision": "CHANGES_REQUESTED",
    "first_review_at": "2026-11-04T11:41:06Z",
-   "last_activity_at": "2026-12-09T00:40:42Z"
+   "last_activity_at": "2026-12-30T14:43:11Z"
   },
   {
    "number": 124066,
@@ -35088,7 +35088,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": "2026-12-22T14:56:55Z",
-   "last_activity_at": "2026-12-23T08:12:36Z"
+   "last_activity_at": "2026-12-30T18:52:31Z"
   },
   {
    "number": 128822,
@@ -36241,7 +36241,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-21T15:23:34Z"
+   "last_activity_at": "2026-12-30T11:46:24Z"
   },
   {
    "number": 130378,
@@ -36380,7 +36380,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-22T21:01:10Z",
-   "last_activity_at": "2026-12-24T22:25:59Z"
+   "last_activity_at": "2026-12-30T14:30:06Z"
   },
   {
    "number": 130596,
@@ -36433,7 +36433,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-23T17:10:45Z"
+   "last_activity_at": "2026-12-30T14:17:45Z"
   },
   {
    "number": 130668,
@@ -36527,7 +36527,7 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-28T07:55:16Z"
+   "last_activity_at": "2026-12-30T13:23:48Z"
   },
   {
    "number": 130877,
@@ -36568,11 +36568,11 @@
    "title": "drivers: display: st77xx: merge the ST7735R, ST7789V and ST7796S drivers",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130906",
    "author": "walidbadar",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-25T15:42:23Z",
    "labeled_at": "2026-12-25T17:34:01Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-30T07:13:39Z",
+   "merged_at": "2026-12-30T07:13:39Z",
    "areas": [
     "Boards/SoCs",
     "Devicetree Binding",
@@ -36581,7 +36581,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-25T17:49:56Z",
-   "last_activity_at": "2026-12-29T18:08:13Z"
+   "last_activity_at": "2026-12-30T07:25:14Z"
   },
   {
    "number": 130924,
@@ -36651,7 +36651,24 @@
    ],
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
-   "last_activity_at": "2026-12-27T12:02:57Z"
+   "last_activity_at": "2026-12-30T18:50:28Z"
+  },
+  {
+   "number": 131008,
+   "title": "drivers: ipm: remove '&' when assigning init function",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131008",
+   "author": "StaryAnoda",
+   "state": "open",
+   "created_at": "2026-12-27T12:09:10Z",
+   "labeled_at": "2026-12-30T09:54:02Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "IPM"
+   ],
+   "review_decision": "APPROVED",
+   "first_review_at": "2026-12-30T10:49:54Z",
+   "last_activity_at": "2026-12-30T17:02:06Z"
   },
   {
    "number": 131043,
@@ -36675,17 +36692,17 @@
    "title": "drivers: smbus: make STM32 and IT51XXX device configurations const",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131046",
    "author": "NortonLi0202",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-28T06:49:00Z",
    "labeled_at": "2026-12-28T06:50:41Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2026-12-30T19:30:07Z",
+   "merged_at": "2026-12-30T19:30:07Z",
    "areas": [
     "SMBus"
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-29T16:42:00Z",
-   "last_activity_at": "2026-12-30T00:37:23Z"
+   "last_activity_at": "2026-12-30T19:30:07Z"
   },
   {
    "number": 131079,
@@ -36724,9 +36741,9 @@
     "Samples",
     "Tests"
    ],
-   "review_decision": "REVIEW_REQUIRED",
+   "review_decision": "APPROVED",
    "first_review_at": "2026-12-29T09:51:44Z",
-   "last_activity_at": "2026-12-29T10:29:34Z"
+   "last_activity_at": "2026-12-30T10:10:04Z"
   },
   {
    "number": 131162,
@@ -36795,6 +36812,137 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2026-12-30T03:02:30Z"
+  },
+  {
+   "number": 131288,
+   "title": "drivers: timer: stm32_lptim: raise LPTIM_GUARD_VALUE to 3",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131288",
+   "author": "annagerig",
+   "state": "open",
+   "created_at": "2026-12-30T10:57:37Z",
+   "labeled_at": "2026-12-30T10:59:03Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Timer"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-30T10:59:22Z"
+  },
+  {
+   "number": 131309,
+   "title": "drivers: video: stm32_venc: keep the capture timestamp",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131309",
+   "author": "Mateuszzx",
+   "state": "open",
+   "created_at": "2026-12-30T14:52:04Z",
+   "labeled_at": "2026-12-30T14:53:51Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Video"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-30T14:54:11Z"
+  },
+  {
+   "number": 131315,
+   "title": "dts: arm: st: u5/h7: add RNG kernel clock",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131315",
+   "author": "MaazSk",
+   "state": "open",
+   "created_at": "2026-12-30T15:18:24Z",
+   "labeled_at": "2026-12-30T15:19:43Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs",
+    "Ethernet",
+    "Samples"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-30T15:20:13Z"
+  },
+  {
+   "number": 131317,
+   "title": "boards, tests: fix outdated toolchain names",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131317",
+   "author": "tpambor",
+   "state": "open",
+   "created_at": "2026-12-30T15:20:42Z",
+   "labeled_at": "2026-12-30T15:22:07Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs",
+    "Build System",
+    "CMSIS-DSP",
+    "Debugging",
+    "Kernel",
+    "POSIX",
+    "Samples",
+    "Tests",
+    "Testsuite",
+    "Twister"
+   ],
+   "review_decision": "APPROVED",
+   "first_review_at": "2026-12-30T19:07:03Z",
+   "last_activity_at": "2026-12-30T19:29:58Z"
+  },
+  {
+   "number": 131318,
+   "title": "drivers: i2c: stm32: load first byte before START also without DMA",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131318",
+   "author": "coran21",
+   "state": "open",
+   "created_at": "2026-12-30T15:26:13Z",
+   "labeled_at": "2026-12-30T15:27:46Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "I2C"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-30T16:06:12Z"
+  },
+  {
+   "number": 131321,
+   "title": "drivers: flash: remove '&' when assigning init function",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131321",
+   "author": "StaryAnoda",
+   "state": "open",
+   "created_at": "2026-12-30T16:02:07Z",
+   "labeled_at": "2026-12-30T16:08:15Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Flash"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": "2026-12-30T16:30:35Z",
+   "last_activity_at": "2026-12-30T16:30:35Z"
+  },
+  {
+   "number": 131330,
+   "title": "drivers: watchdog: stm32 wwdg: enforce window.min",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131330",
+   "author": "lnsriravichandran",
+   "state": "open",
+   "created_at": "2026-12-30T17:33:36Z",
+   "labeled_at": "2026-12-30T17:35:03Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Tests",
+    "Watchdog"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2026-12-30T17:36:24Z"
   }
  ]
 }
