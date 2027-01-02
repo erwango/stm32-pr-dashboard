@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2027-01-02T06:11:17Z",
- "watermark": "2027-01-02T05:11:17Z",
+ "generated_at": "2027-01-02T13:42:37Z",
+ "watermark": "2027-01-02T12:42:37Z",
  "prs": [
   {
    "number": 25085,
@@ -32856,7 +32856,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-11-28T12:11:32Z",
-   "last_activity_at": "2027-01-01T15:57:36Z"
+   "last_activity_at": "2027-01-02T11:47:19Z"
   },
   {
    "number": 126960,
@@ -34608,11 +34608,11 @@
    "title": "drivers: mbox: add STM32 IPCC driver",
    "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128524",
    "author": "mariopaja",
-   "state": "open",
+   "state": "merged",
    "created_at": "2026-12-07T15:37:00Z",
    "labeled_at": "2026-12-07T15:38:32Z",
-   "closed_at": null,
-   "merged_at": null,
+   "closed_at": "2027-01-02T06:33:18Z",
+   "merged_at": "2027-01-02T06:33:17Z",
    "areas": [
     "Devicetree Binding",
     "IPM",
@@ -34621,7 +34621,7 @@
    ],
    "review_decision": "APPROVED",
    "first_review_at": "2026-12-08T17:58:53Z",
-   "last_activity_at": "2027-01-02T05:00:35Z"
+   "last_activity_at": "2027-01-02T06:33:18Z"
   },
   {
    "number": 128526,
@@ -37085,6 +37085,23 @@
    "review_decision": "REVIEW_REQUIRED",
    "first_review_at": null,
    "last_activity_at": "2027-01-01T07:25:37Z"
+  },
+  {
+   "number": 131545,
+   "title": "boards: st: nucleo_u3c5zi_q: supply the core from the SMPS",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131545",
+   "author": "annagerig",
+   "state": "open",
+   "created_at": "2027-01-02T11:28:43Z",
+   "labeled_at": "2027-01-02T11:30:01Z",
+   "closed_at": null,
+   "merged_at": null,
+   "areas": [
+    "Boards/SoCs"
+   ],
+   "review_decision": "REVIEW_REQUIRED",
+   "first_review_at": null,
+   "last_activity_at": "2027-01-02T11:30:13Z"
   }
  ]
 }
